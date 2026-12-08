@@ -1,0 +1,23 @@
+Meridian Panel Works — Proposal MPW-Q-0115
+
+Meridian Panel Works is pleased to propose the following for Canyon Manufacturing MCC.
+
+PROPOSAL SUMMARY
+
+  MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeders: USD 160,000
+  Ethernet network interface, PROFINET: USD 12,500
+  Factory acceptance test: USD 5,000
+  Startup and commissioning: USD 4,500
+  Recommended spare parts package: USD 3,500
+  Warranty, 24 months from energization: USD 2,000
+
+TOTAL LUMP SUM PRICE (base scope): USD 187,500
+
+Lead time: 26 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Pricing is FOB factory. Freight and delivery to site is by the buyer.
+Prices valid 45 days.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

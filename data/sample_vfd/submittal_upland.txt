@@ -1,0 +1,11 @@
+Upland Drive Technologies — Product Data Submittal
+
+Upland Drive Technologies submits the following product data for the engineer of record's review.
+
+DRIVE_COUNT: 10 variable frequency drives, 480V, 2x50HP, 3x100HP, 3x150HP, 2x250HP
+DRIVE_VOLTAGE: Drive voltage: 480 V, 3-phase, 60 Hz
+HARMONIC_FILTERS: Harmonic filters: included for all 10 drives
+BYPASS_SWITCHES: Bypass switches: included for all 10 drives
+WARRANTY_MONTHS: Warranty: 24 months from commissioning date
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

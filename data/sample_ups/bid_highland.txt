@@ -1,0 +1,25 @@
+Highland Systems — Quote HS-Q-0203
+
+Highland Systems is pleased to propose the following for the Omega DC UPS System.
+
+PROPOSAL SUMMARY
+
+  500 kVA online UPS, 480V: USD 138,000
+  Battery cabinets, 10-min runtime at 400 kW: USD 58,000
+  Maintenance bypass switch, 500 kVA: USD 12,500
+  Remote monitoring panel, SNMP: USD 7,000
+  Factory acceptance test: USD 4,000
+  Startup and commissioning: USD 3,500
+  Warranty, 24 months: USD 1,500
+  Freight to site, FOB jobsite: USD 5,500
+
+TOTAL LUMP SUM PRICE (base scope): USD 230,000
+
+Lead time: 18 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+This quotation is valid for 10 days from date above.
+50% with order, 50% prior to shipment.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

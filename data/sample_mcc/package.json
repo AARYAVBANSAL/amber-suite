@@ -1,0 +1,46 @@
+{
+  "project_id": "CANYON-MFG",
+  "package_id": "CANYON-MFG-27-24-00",
+  "package_name": "Motor Control Center (MCC)",
+  "scope_items": [
+    {
+      "id": "M1",
+      "description": "MCC lineup, 480 V, 65 kAIC, with 6 combination starter buckets and 4 feeder circuit breaker sections",
+      "required": true
+    },
+    {
+      "id": "M2",
+      "description": "Ethernet-based monitoring and control network interface",
+      "required": true
+    },
+    {
+      "id": "M3",
+      "description": "Factory acceptance test",
+      "required": true
+    },
+    {
+      "id": "M4",
+      "description": "Site startup and commissioning",
+      "required": true
+    },
+    {
+      "id": "M5",
+      "description": "Spare parts package (spare fusible links and spare starter contactor per size used)",
+      "required": false
+    },
+    {
+      "id": "M6",
+      "description": "24-month warranty from energization",
+      "required": true
+    },
+    {
+      "id": "M7",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-11-15",
+  "order_by_date": "2027-03-15",
+  "budget_usd": 220000,
+  "as_of": "2026-12-07"
+}

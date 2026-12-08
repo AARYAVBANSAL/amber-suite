@@ -1,0 +1,51 @@
+{
+  "project_id": "DELTA-CTR",
+  "package_id": "DELTA-CTR-27-32-00",
+  "package_name": "Emergency Generator System (2000 kW)",
+  "scope_items": [
+    {
+      "id": "G1",
+      "description": "2000 kW standby diesel generator set, 480 V, 3-phase, 4-wire, 60 Hz, complete with engine, alternator and control panel",
+      "required": true
+    },
+    {
+      "id": "G2",
+      "description": "Automatic transfer switch (ATS), 4000 A, bypass isolation type",
+      "required": true
+    },
+    {
+      "id": "G3",
+      "description": "Sub-base fuel tank, minimum 500 gallons, integral with generator skid",
+      "required": true
+    },
+    {
+      "id": "G4",
+      "description": "Outdoor weather-protective, sound-attenuated enclosure, NEMA 3R",
+      "required": true
+    },
+    {
+      "id": "G5",
+      "description": "Factory acceptance test with certified test report",
+      "required": true
+    },
+    {
+      "id": "G6",
+      "description": "Site startup and commissioning, one day",
+      "required": true
+    },
+    {
+      "id": "G7",
+      "description": "24-month warranty from commissioning date",
+      "required": true
+    },
+    {
+      "id": "G8",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-10-15",
+  "order_by_date": "2027-02-01",
+  "budget_usd": 450000,
+  "as_of": "2026-12-07"
+}

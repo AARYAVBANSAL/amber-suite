@@ -1,0 +1,25 @@
+Falcon Power Systems — Proposal FPS-2026-0812
+
+Falcon Power Systems is pleased to quote the following for the Omega Data Center UPS Package.
+
+PROPOSAL SUMMARY
+
+  500 kVA online double-conversion UPS, 480V in/out: USD 148,000
+  Battery cabinets, 10-min runtime at 400 kW load: USD 62,000
+  Maintenance bypass switch, 500 kVA: USD 14,000
+  Remote monitoring panel, SNMP interface: USD 8,000
+  Factory acceptance test with certified test report: USD 5,000
+  Site startup and commissioning: USD 4,500
+  Warranty, 24 months from commissioning: USD 2,000
+  Freight and delivery FOB jobsite: USD 6,500
+
+TOTAL LUMP SUM PRICE (base scope): USD 250,000
+
+Lead time: 22 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Prices valid 60 days.
+Payment: 30% with PO, 70% on delivery.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

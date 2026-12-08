@@ -1,0 +1,6 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+VFD-100,VFD submittal review and approval,2027-05-01,2027-05-22,
+VFD-110,Procure and deliver variable frequency drives,2027-05-22,2027-08-15,VFD-100
+VFD-120,Electrical rough-in for drives,2027-06-15,2027-08-01,
+VFD-130,Install and wire variable frequency drives,2027-08-15,2027-09-01,"VFD-110,VFD-120"
+VFD-140,"VFD startup, commissioning and testing",2027-09-01,2027-09-15,VFD-130

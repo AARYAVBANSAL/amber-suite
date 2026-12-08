@@ -1,0 +1,809 @@
+{
+  "scope": [
+    {
+      "id": "M1",
+      "description": "MCC lineup, 480 V, 65 kAIC, with 6 combination starter buckets and 4 feeder circuit breaker sections",
+      "required": true
+    },
+    {
+      "id": "M2",
+      "description": "Ethernet-based monitoring and control network interface",
+      "required": true
+    },
+    {
+      "id": "M3",
+      "description": "Factory acceptance test",
+      "required": true
+    },
+    {
+      "id": "M4",
+      "description": "Site startup and commissioning",
+      "required": true
+    },
+    {
+      "id": "M5",
+      "description": "Spare parts package (spare fusible links and spare starter contactor per size used)",
+      "required": false
+    },
+    {
+      "id": "M6",
+      "description": "24-month warranty from energization",
+      "required": true
+    },
+    {
+      "id": "M7",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_jasper.txt": {
+      "vendor_name": "Jasper Controls",
+      "vendor_name_quote": "Jasper Controls is pleased to quote the following for the Canyon Manufacturing MCC Package.",
+      "total_price": 191500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 191,500",
+      "lead_time_weeks": 24,
+      "lead_time_quote": "Lead time: 24 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers",
+          "amount": 158000,
+          "scope_ids": [
+            "M1"
+          ],
+          "is_optional_adder": false,
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers: USD 158,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Ethernet monitoring and control network interface",
+          "amount": 12000,
+          "scope_ids": [
+            "M2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Ethernet monitoring and control network interface: USD 12,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 5000,
+          "scope_ids": [
+            "M3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning",
+          "amount": 4500,
+          "scope_ids": [
+            "M4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Spare parts package",
+          "amount": 3500,
+          "scope_ids": [
+            "M5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Spare parts package: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 1500,
+          "scope_ids": [
+            "M6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 7000,
+          "scope_ids": [
+            "M7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 7,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "M1",
+          "status": "included",
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers"
+        },
+        {
+          "scope_id": "M2",
+          "status": "included",
+          "quote": "Ethernet monitoring and control network interface"
+        },
+        {
+          "scope_id": "M3",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "M4",
+          "status": "included",
+          "quote": "Site startup and commissioning"
+        },
+        {
+          "scope_id": "M5",
+          "status": "included",
+          "quote": "Spare parts package"
+        },
+        {
+          "scope_id": "M6",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "M7",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_kestrel.txt": {
+      "vendor_name": "Kestrel Industrial",
+      "vendor_name_quote": "Kestrel Industrial submits this quotation for the Canyon Manufacturing Motor Control Center.",
+      "total_price": 170000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 170,000",
+      "lead_time_weeks": 20,
+      "lead_time_quote": "Lead time: 20 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "MCC lineup, 480V, 42 kAIC, 6 combination starters, 4 feeder breakers",
+          "amount": 143000,
+          "scope_ids": [
+            "M1"
+          ],
+          "is_optional_adder": false,
+          "quote": "MCC lineup, 480V, 42 kAIC, 6 combination starters, 4 feeder breakers: USD 143,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Network monitoring interface, Modbus TCP",
+          "amount": 10500,
+          "scope_ids": [
+            "M2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Network monitoring interface, Modbus TCP: USD 10,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 4500,
+          "scope_ids": [
+            "M3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning",
+          "amount": 4000,
+          "scope_ids": [
+            "M4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 1500,
+          "scope_ids": [
+            "M6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight to site",
+          "amount": 6500,
+          "scope_ids": [
+            "M7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight to site: USD 6,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "M1",
+          "status": "included",
+          "quote": "MCC lineup, 480V, 42 kAIC, 6 combination starters, 4 feeder breakers"
+        },
+        {
+          "scope_id": "M2",
+          "status": "included",
+          "quote": "Network monitoring interface, Modbus TCP"
+        },
+        {
+          "scope_id": "M3",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "M4",
+          "status": "included",
+          "quote": "Startup and commissioning"
+        },
+        {
+          "scope_id": "M5",
+          "status": "excluded",
+          "quote": "Spare parts package is not included in this proposal."
+        },
+        {
+          "scope_id": "M6",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "M7",
+          "status": "included",
+          "quote": "Freight to site"
+        }
+      ],
+      "exclusions": [
+        {
+          "text": "Spare parts package is not included in this proposal.",
+          "scope_ids": [
+            "M5"
+          ],
+          "quote": "Spare parts package is not included in this proposal.",
+          "locator": "p.1"
+        }
+      ],
+      "conditions": []
+    },
+    "bid_lakeview.txt": {
+      "vendor_name": "Lakeview Electrical",
+      "vendor_name_quote": "Lakeview Electrical offers the following for the Canyon Manufacturing MCC Package.",
+      "total_price": 180500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 180,500",
+      "lead_time_weeks": 22,
+      "lead_time_quote": "Lead time: 22 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "MCC lineup, 480V, 65 kAIC, 6 starters, 4 feeders",
+          "amount": 155000,
+          "scope_ids": [
+            "M1"
+          ],
+          "is_optional_adder": false,
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 starters, 4 feeders: USD 155,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Ethernet monitoring, control network interface",
+          "amount": 11500,
+          "scope_ids": [
+            "M2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Ethernet monitoring, control network interface: USD 11,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 4500,
+          "scope_ids": [
+            "M3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, one day",
+          "amount": 4000,
+          "scope_ids": [
+            "M4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, one day: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Spare parts package",
+          "amount": 3000,
+          "scope_ids": [
+            "M5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Spare parts package: USD 3,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months",
+          "amount": 1500,
+          "scope_ids": [
+            "M6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery to site",
+          "amount": 6500,
+          "scope_ids": [
+            "M7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery to site: USD 6,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "M1",
+          "status": "included",
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 starters, 4 feeders"
+        },
+        {
+          "scope_id": "M2",
+          "status": "included",
+          "quote": "Ethernet monitoring, control network interface"
+        },
+        {
+          "scope_id": "M3",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "M4",
+          "status": "included",
+          "quote": "Startup and commissioning, one day"
+        },
+        {
+          "scope_id": "M5",
+          "status": "included",
+          "quote": "Spare parts package"
+        },
+        {
+          "scope_id": "M6",
+          "status": "included",
+          "quote": "Warranty, 24 months"
+        },
+        {
+          "scope_id": "M7",
+          "status": "included",
+          "quote": "Freight and delivery to site"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_meridian.txt": {
+      "vendor_name": "Meridian Panel Works",
+      "vendor_name_quote": "Meridian Panel Works is pleased to propose the following for Canyon Manufacturing MCC.",
+      "total_price": 187500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 187,500",
+      "lead_time_weeks": 26,
+      "lead_time_quote": "Lead time: 26 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeders",
+          "amount": 160000,
+          "scope_ids": [
+            "M1"
+          ],
+          "is_optional_adder": false,
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeders: USD 160,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Ethernet network interface, PROFINET",
+          "amount": 12500,
+          "scope_ids": [
+            "M2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Ethernet network interface, PROFINET: USD 12,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 5000,
+          "scope_ids": [
+            "M3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning",
+          "amount": 4500,
+          "scope_ids": [
+            "M4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Recommended spare parts package",
+          "amount": 3500,
+          "scope_ids": [
+            "M5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Recommended spare parts package: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 2000,
+          "scope_ids": [
+            "M6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 2,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "M1",
+          "status": "included",
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeders"
+        },
+        {
+          "scope_id": "M2",
+          "status": "included",
+          "quote": "Ethernet network interface, PROFINET"
+        },
+        {
+          "scope_id": "M3",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "M4",
+          "status": "included",
+          "quote": "Startup and commissioning"
+        },
+        {
+          "scope_id": "M5",
+          "status": "included",
+          "quote": "Recommended spare parts package"
+        },
+        {
+          "scope_id": "M6",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "M7",
+          "status": "excluded",
+          "quote": "Freight and delivery to site is by the buyer."
+        }
+      ],
+      "exclusions": [
+        {
+          "text": "Freight and delivery to site is by the buyer.",
+          "scope_ids": [
+            "M7"
+          ],
+          "quote": "Freight and delivery to site is by the buyer.",
+          "locator": "p.1"
+        }
+      ],
+      "conditions": [
+        {
+          "text": "FOB factory \u2014 freight by buyer",
+          "category": "commercial",
+          "impact": "medium",
+          "quote": "Pricing is FOB factory. Freight and delivery to site is by the buyer.",
+          "locator": "p.1"
+        }
+      ]
+    },
+    "bid_northridge.txt": {
+      "vendor_name": "Northridge Electric",
+      "vendor_name_quote": "Northridge Electric submits this quotation for the Canyon Manufacturing MCC Package.",
+      "total_price": 199500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 199,500",
+      "lead_time_weeks": 28,
+      "lead_time_quote": "Lead time: 28 weeks from release for fabrication.",
+      "validity_days": 30,
+      "line_items": [
+        {
+          "description": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers, complete",
+          "amount": 163000,
+          "scope_ids": [
+            "M1"
+          ],
+          "is_optional_adder": false,
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers, complete: USD 163,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Ethernet monitoring and control interface, EtherNet/IP",
+          "amount": 13000,
+          "scope_ids": [
+            "M2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Ethernet monitoring and control interface, EtherNet/IP: USD 13,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified test report",
+          "amount": 5500,
+          "scope_ids": [
+            "M3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified test report: USD 5,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning, two days",
+          "amount": 5000,
+          "scope_ids": [
+            "M4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning, two days: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Spare parts package",
+          "amount": 3500,
+          "scope_ids": [
+            "M5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Spare parts package: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 2000,
+          "scope_ids": [
+            "M6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 7500,
+          "scope_ids": [
+            "M7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 7,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "M1",
+          "status": "included",
+          "quote": "MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers, complete"
+        },
+        {
+          "scope_id": "M2",
+          "status": "included",
+          "quote": "Ethernet monitoring and control interface, EtherNet/IP"
+        },
+        {
+          "scope_id": "M3",
+          "status": "included",
+          "quote": "Factory acceptance test with certified test report"
+        },
+        {
+          "scope_id": "M4",
+          "status": "included",
+          "quote": "Site startup and commissioning, two days"
+        },
+        {
+          "scope_id": "M5",
+          "status": "included",
+          "quote": "Spare parts package"
+        },
+        {
+          "scope_id": "M6",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "M7",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "MCC shall be rated 480 V, 3-phase, 4-wire, 60 Hz.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "interrupting_rating_kaic",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 65,
+      "value_text": null,
+      "unit": "kAIC",
+      "mandatory": true,
+      "quote": "Short-circuit interrupting rating shall be not less than 65 kAIC at 480 V.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.C",
+      "attribute": "combination_starters",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 6,
+      "value_text": null,
+      "unit": "units",
+      "mandatory": true,
+      "quote": "MCC shall include not less than six combination motor starter buckets.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.D",
+      "attribute": "feeder_breakers",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 4,
+      "value_text": null,
+      "unit": "units",
+      "mandatory": true,
+      "quote": "MCC shall include not less than four feeder circuit breaker sections.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "network_interface",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "An Ethernet-based monitoring and control network interface shall be provided.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from date of energization.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_jasper.txt": {
+      "vendor_marker": "Jasper Controls",
+      "claims": {
+        "voltage": {
+          "found": true,
+          "quote": "Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "interrupting_rating_kaic": {
+          "found": true,
+          "quote": "Short-circuit interrupting rating: 65 kAIC at 480 V",
+          "value": 65,
+          "value_text": null,
+          "unit": "kAIC",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "combination_starters": {
+          "found": true,
+          "quote": "6 combination motor starter buckets, NEMA sizes 1-5",
+          "value": 6,
+          "value_text": null,
+          "unit": "units",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "feeder_breakers": {
+          "found": true,
+          "quote": "4 feeder circuit breaker sections, 100-400A molded case",
+          "value": 4,
+          "value_text": null,
+          "unit": "units",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "network_interface": {
+          "found": true,
+          "quote": "Ethernet monitoring and control interface: EtherNet/IP, included",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Warranty: 24 months from date of energization",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_kestrel.txt",
+      "bid_lakeview.txt",
+      "bid_meridian.txt",
+      "bid_jasper.txt",
+      "bid_northridge.txt"
+    ],
+    "leveled_mid": {
+      "bid_jasper.txt": 191500,
+      "bid_kestrel.txt": 170000,
+      "bid_lakeview.txt": 180500,
+      "bid_meridian.txt": 194500,
+      "bid_northridge.txt": 199500
+    },
+    "leveled_rank": [
+      "bid_kestrel.txt",
+      "bid_lakeview.txt",
+      "bid_jasper.txt",
+      "bid_meridian.txt",
+      "bid_northridge.txt"
+    ],
+    "arithmetic_mismatch": [
+      "bid_lakeview.txt"
+    ],
+    "submittal_jasper_statuses": {}
+  }
+}

@@ -1,0 +1,1588 @@
+{
+ "scope": [
+  {
+   "id": "S1",
+   "description": "Four 2500 kVA pad-mount transformers, 34.5 kV to 480Y/277 V, complete",
+   "required": true
+  },
+  {
+   "id": "S2",
+   "description": "Factory routine and impulse tests with certified test reports",
+   "required": true
+  },
+  {
+   "id": "S3",
+   "description": "Freight and delivery to site (FOB jobsite)",
+   "required": true
+  },
+  {
+   "id": "S4",
+   "description": "Offloading and setting on pads",
+   "required": true
+  },
+  {
+   "id": "S5",
+   "description": "Seismic certification per IBC",
+   "required": true
+  },
+  {
+   "id": "S6",
+   "description": "24-month warranty from energization",
+   "required": true
+  }
+ ],
+ "bids": {
+  "bid_harbor.pdf": {
+   "vendor_name": "Harbor Transformer Co.",
+   "vendor_name_quote": "Harbor Transformer Co. is pleased to quote",
+   "total_price": 567000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 567,000",
+   "total_locator": "p.1",
+   "lead_time_weeks": 50,
+   "lead_time_quote": "Lead time is 50 weeks from release for manufacturing.",
+   "validity_days": 45,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 512000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V, as specified: USD 512,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 18000,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 18,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery FOB jobsite",
+     "amount": 22000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery FOB jobsite: USD 22,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 9000,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 9,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 6000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V, as specified: USD 512,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 18,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery FOB jobsite: USD 22,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 9,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [],
+   "conditions": []
+  },
+  "bid_kestrel.pdf": {
+   "vendor_name": "Kestrel Electric",
+   "vendor_name_quote": "Kestrel Electric submits this proposal for",
+   "total_price": 475500,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 475,500",
+   "total_locator": "p.1",
+   "lead_time_weeks": 44,
+   "lead_time_quote": "Lead time is 44 weeks from release for manufacturing.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 468000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 468,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 7500,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 7,500",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 468,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "partial",
+     "quote": "Routine factory tests are included in the unit price.",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "excluded",
+     "quote": "Prices are FOB factory; freight to site is by the buyer.",
+     "locator": "p.2"
+    },
+    {
+     "scope_id": "S4",
+     "status": "excluded",
+     "quote": "Offloading and setting are by others.",
+     "locator": "p.2"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 7,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Impulse testing and certified test reports are excluded",
+     "scope_ids": [
+      "S2"
+     ],
+     "quote": "Impulse testing and certified test reports are excluded.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Prices are FOB factory; freight to site is by the buyer",
+     "scope_ids": [
+      "S3"
+     ],
+     "quote": "Prices are FOB factory; freight to site is by the buyer.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Offloading and setting are by others",
+     "scope_ids": [
+      "S4"
+     ],
+     "quote": "Offloading and setting are by others.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Core steel price adjustment at shipment",
+     "category": "commercial",
+     "impact": "high",
+     "quote": "Core steel is subject to a price adjustment at time of shipment.",
+     "locator": "p.2"
+    }
+   ]
+  },
+  "bid_meridian.pdf": {
+   "vendor_name": "Meridian Power Equipment",
+   "vendor_name_quote": "Meridian Power Equipment offers the following for",
+   "total_price": 499000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 499,000",
+   "total_locator": "p.1",
+   "lead_time_weeks": 36,
+   "lead_time_quote": "Lead time is 36 weeks from release for manufacturing.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers wit",
+     "amount": 455000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers with aluminum windings: USD 455,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 16000,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 16,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery to site",
+     "amount": 20000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery to site: USD 20,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 8000,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 8,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Adder",
+     "amount": 9000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": true,
+     "quote": "Seismic certification per IBC, add: USD 9,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers with aluminum windings: USD 455,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 16,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery to site: USD 20,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 8,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "excluded",
+     "quote": "Seismic certification is not included in the base price.",
+     "locator": "p.2"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Seismic certification is not included in the base price",
+     "scope_ids": [
+      "S5"
+     ],
+     "quote": "Seismic certification is not included in the base price.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Aluminum windings in lieu of copper",
+     "category": "technical",
+     "impact": "high",
+     "quote": "Windings are aluminum in lieu of copper.",
+     "locator": "p.2"
+    }
+   ]
+  },
+  "bid_northgate.pdf": {
+   "vendor_name": "Northgate Magnetics",
+   "vendor_name_quote": "Northgate Magnetics is pleased to propose",
+   "total_price": 609000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 609,000",
+   "total_locator": "p.1",
+   "lead_time_weeks": 30,
+   "lead_time_quote": "Lead time is 30 weeks from release for manufacturing.",
+   "validity_days": 60,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 548000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V, copper windings: USD 548,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 19500,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 19,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery FOB jobsite",
+     "amount": 24000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery FOB jobsite: USD 24,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 10500,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 10,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 7000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 7,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V, copper windings: USD 548,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 19,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery FOB jobsite: USD 24,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 10,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 7,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [],
+   "conditions": []
+  },
+  "bid_osprey.pdf": {
+   "vendor_name": "Osprey Grid Solutions",
+   "vendor_name_quote": "Osprey Grid Solutions is pleased to quote",
+   "total_price": 548000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 548,000",
+   "total_locator": "p.1",
+   "lead_time_weeks": 46,
+   "lead_time_quote": "Lead time is 46 weeks from release for manufacturing.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, as",
+     "amount": 490000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, as specified: USD 490,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 17000,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 17,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery FOB jobsite",
+     "amount": 21000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery FOB jobsite: USD 21,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 9500,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 9,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 6500,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 6,500",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, as specified: USD 490,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 17,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery FOB jobsite: USD 21,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 9,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 6,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [],
+   "conditions": []
+  },
+  "bid_pinecrest.pdf": {
+   "vendor_name": "Pinecrest Transformers",
+   "vendor_name_quote": "Pinecrest Transformers offers the following for",
+   "total_price": 552000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 552,000",
+   "total_locator": "p.1",
+   "lead_time_weeks": 40,
+   "lead_time_quote": "Lead time is 40 weeks from release for manufacturing.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 497000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 497,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 17500,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 17,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery to site",
+     "amount": 23000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery to site: USD 23,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 8500,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 8,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 6000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 497,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 17,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery to site: USD 23,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 8,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "partial",
+     "quote": "Standard warranty is 12 months from shipment.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [],
+   "conditions": []
+  },
+  "bid_quarry.pdf": {
+   "vendor_name": "Quarry Electric Works",
+   "vendor_name_quote": "Quarry Electric Works submits this proposal for",
+   "total_price": 509500,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 509,500",
+   "total_locator": "p.1",
+   "lead_time_weeks": 60,
+   "lead_time_quote": "Lead time is 60 weeks from release for manufacturing.",
+   "validity_days": 10,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 470000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 470,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 15000,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 15,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight and delivery to site",
+     "amount": 19000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery to site: USD 19,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 5500,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 5,500",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 470,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 15,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight and delivery to site: USD 19,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "excluded",
+     "quote": "Offloading, rigging and setting are by others.",
+     "locator": "p.2"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 5,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Offloading, rigging and setting are by others",
+     "scope_ids": [
+      "S4"
+     ],
+     "quote": "Offloading, rigging and setting are by others.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Proposal valid only 10 days",
+     "category": "commercial",
+     "impact": "medium",
+     "quote": "This proposal is valid for 10 days.",
+     "locator": "p.2"
+    }
+   ]
+  },
+  "bid_ridgeline.pdf": {
+   "vendor_name": "Ridgeline Power",
+   "vendor_name_quote": "Ridgeline Power is pleased to quote",
+   "total_price": 511500,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 511,500",
+   "total_locator": "p.1",
+   "lead_time_weeks": 42,
+   "lead_time_quote": "Lead time is 42 weeks from release for manufacturing.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Four 2500 kVA pad-mount transformers, 34",
+     "amount": 480000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 480,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory routine and impulse tests with c",
+     "amount": 16500,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory routine and impulse tests with certified reports: USD 16,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Offloading and setting on pads",
+     "amount": 9000,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Offloading and setting on pads: USD 9,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification per IBC",
+     "amount": 6000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "Four 2500 kVA pad-mount transformers, 34.5 kV - 480Y/277 V: USD 480,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory routine and impulse tests with certified reports: USD 16,500",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Freight to jobsite is included.",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Offloading and setting on pads: USD 9,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 6,000",
+     "locator": "p.1"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization.",
+     "locator": "p.1"
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Freight is excluded; pricing is FOB factory",
+     "scope_ids": [
+      "S3"
+     ],
+     "quote": "Freight is excluded; pricing is FOB factory.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": []
+  }
+ },
+ "spec_requirements": [
+  {
+   "clause": "2.1.A",
+   "attribute": "rated_power",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 2500,
+   "value_text": null,
+   "unit": "kVA",
+   "mandatory": true,
+   "quote": "Transformers shall be rated not less than 2500 kVA.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.B",
+   "attribute": "primary_voltage",
+   "kind": "numeric",
+   "operator": "==",
+   "value": 34.5,
+   "value_text": null,
+   "unit": "kV",
+   "mandatory": true,
+   "quote": "Primary voltage shall be 34.5 kV.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.C",
+   "attribute": "secondary_voltage",
+   "kind": "numeric",
+   "operator": "==",
+   "value": 480,
+   "value_text": null,
+   "unit": "V",
+   "mandatory": true,
+   "quote": "Secondary voltage shall be 480 V wye with neutral.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.D",
+   "attribute": "winding_material",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "copper",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Windings shall be copper.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.E",
+   "attribute": "insulating_fluid",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "natural ester",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Insulating fluid shall be natural ester.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.F",
+   "attribute": "basic_impulse_level",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 150,
+   "value_text": null,
+   "unit": "kV",
+   "mandatory": true,
+   "quote": "Primary basic impulse level shall be not less than 150 kV.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.G",
+   "attribute": "impedance",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 5.5,
+   "value_text": null,
+   "unit": "percent",
+   "mandatory": true,
+   "quote": "Impedance shall be not less than 5.5 percent.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.H",
+   "attribute": "sound_level",
+   "kind": "numeric",
+   "operator": "<=",
+   "value": 64,
+   "value_text": null,
+   "unit": "dB",
+   "mandatory": true,
+   "quote": "Sound level shall not exceed 64 dB.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.I",
+   "attribute": "efficiency_standard",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "DOE 10 CFR 431",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Efficiency shall comply with DOE 10 CFR 431.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "3.1.A",
+   "attribute": "seismic_certification",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Manufacturer shall provide seismic certification per IBC for the installed location.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.1.B",
+   "attribute": "impulse_test_reports",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Manufacturer shall perform impulse tests and furnish certified test reports.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.2.A",
+   "attribute": "warranty_period",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 24,
+   "value_text": null,
+   "unit": "months",
+   "mandatory": true,
+   "quote": "Warranty shall be not less than 24 months from energization.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.2.B",
+   "attribute": "spare_bushings",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": false,
+   "quote": "Manufacturer should provide one spare set of primary bushings.",
+   "locator": "p.3"
+  }
+ ],
+ "submittal_claims": {
+  "submittal_harbor.pdf": {
+   "vendor_marker": "Harbor Transformer Co.",
+   "claims": {
+    "rated_power": {
+     "found": true,
+     "quote": "Rating: 2500 kVA",
+     "value": 2500,
+     "value_text": null,
+     "unit": "kVA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "primary_voltage": {
+     "found": true,
+     "quote": "Primary voltage: 34.5 kV",
+     "value": 34.5,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "secondary_voltage": {
+     "found": true,
+     "quote": "Secondary voltage: 480Y/277 V",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "winding_material": {
+     "found": true,
+     "quote": "Windings: copper",
+     "value": null,
+     "value_text": "copper",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "insulating_fluid": {
+     "found": true,
+     "quote": "Insulating fluid: natural ester",
+     "value": null,
+     "value_text": "natural ester",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "basic_impulse_level": {
+     "found": true,
+     "quote": "Primary BIL: 150 kV",
+     "value": 150,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "impedance": {
+     "found": true,
+     "quote": "Impedance: 5.75 percent",
+     "value": 5.75,
+     "value_text": null,
+     "unit": "percent",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "sound_level": {
+     "found": true,
+     "quote": "Sound level: 62 dB",
+     "value": 62,
+     "value_text": null,
+     "unit": "dB",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "efficiency_standard": {
+     "found": true,
+     "quote": "Efficiency: complies with DOE 10 CFR 431",
+     "value": null,
+     "value_text": "DOE 10 CFR 431",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "impulse_test_reports": {
+     "found": true,
+     "quote": "Impulse tests performed; certified test reports furnished.",
+     "value": null,
+     "value_text": "furnished",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 24 months from energization.",
+     "value": 24,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_bushings": {
+     "found": true,
+     "quote": "One spare set of primary bushings is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    }
+   }
+  },
+  "submittal_northgate.pdf": {
+   "vendor_marker": "Northgate Magnetics",
+   "claims": {
+    "rated_power": {
+     "found": true,
+     "quote": "Rating: 2500 kVA",
+     "value": 2500,
+     "value_text": null,
+     "unit": "kVA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "primary_voltage": {
+     "found": true,
+     "quote": "Primary voltage: 34,500 V delta",
+     "value": 34500,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "secondary_voltage": {
+     "found": true,
+     "quote": "Secondary voltage: 480Y/277 V",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "winding_material": {
+     "found": true,
+     "quote": "Windings: copper",
+     "value": null,
+     "value_text": "copper",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "insulating_fluid": {
+     "found": true,
+     "quote": "Insulating fluid: natural ester",
+     "value": null,
+     "value_text": "natural ester",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "basic_impulse_level": {
+     "found": true,
+     "quote": "Primary BIL: 150 kV",
+     "value": 150,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "impedance": {
+     "found": true,
+     "quote": "Impedance: 5.75 percent",
+     "value": 5.75,
+     "value_text": null,
+     "unit": "percent",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "sound_level": {
+     "found": true,
+     "quote": "Sound level: 62 dB",
+     "value": 62,
+     "value_text": null,
+     "unit": "dB",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "efficiency_standard": {
+     "found": true,
+     "quote": "Efficiency: complies with DOE 10 CFR 431",
+     "value": null,
+     "value_text": "DOE 10 CFR 431",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "impulse_test_reports": {
+     "found": true,
+     "quote": "Impulse tests performed; certified test reports furnished.",
+     "value": null,
+     "value_text": "furnished",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 24 months from energization.",
+     "value": 24,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_bushings": {
+     "found": false,
+     "quote": null,
+     "value": null,
+     "value_text": null,
+     "unit": null,
+     "locator": null,
+     "judgement": null
+    }
+   }
+  },
+  "submittal_meridian.pdf": {
+   "vendor_marker": "Meridian Power Equipment",
+   "claims": {
+    "rated_power": {
+     "found": true,
+     "quote": "Rating: 2500 kVA",
+     "value": 2500,
+     "value_text": null,
+     "unit": "kVA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "primary_voltage": {
+     "found": true,
+     "quote": "Primary voltage: 34.5 kV",
+     "value": 34.5,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "secondary_voltage": {
+     "found": true,
+     "quote": "Secondary voltage: 480Y/277 V",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "winding_material": {
+     "found": true,
+     "quote": "Windings: aluminum",
+     "value": null,
+     "value_text": "aluminum",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "insulating_fluid": {
+     "found": true,
+     "quote": "Insulating fluid: mineral oil",
+     "value": null,
+     "value_text": "mineral oil",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "basic_impulse_level": {
+     "found": true,
+     "quote": "Primary BIL: 150 kV",
+     "value": 150,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "impedance": {
+     "found": true,
+     "quote": "Impedance: 5.75 percent",
+     "value": 5.75,
+     "value_text": null,
+     "unit": "percent",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "sound_level": {
+     "found": true,
+     "quote": "Sound level: 62 dB",
+     "value": 62,
+     "value_text": null,
+     "unit": "dB",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "efficiency_standard": {
+     "found": true,
+     "quote": "Efficiency: complies with DOE 10 CFR 431",
+     "value": null,
+     "value_text": "DOE 10 CFR 431",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "impulse_test_reports": {
+     "found": true,
+     "quote": "Impulse tests performed; certified test reports furnished.",
+     "value": null,
+     "value_text": "furnished",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 24 months from energization.",
+     "value": 24,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_bushings": {
+     "found": true,
+     "quote": "One spare set of primary bushings is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    }
+   }
+  },
+  "submittal_kestrel.pdf": {
+   "vendor_marker": "Kestrel Electric",
+   "claims": {
+    "rated_power": {
+     "found": true,
+     "quote": "Rating: 2500 kVA",
+     "value": 2500,
+     "value_text": null,
+     "unit": "kVA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "primary_voltage": {
+     "found": true,
+     "quote": "Primary voltage: 34.5 kV",
+     "value": 34.5,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "secondary_voltage": {
+     "found": true,
+     "quote": "Secondary voltage: 480Y/277 V",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "winding_material": {
+     "found": true,
+     "quote": "Windings: copper",
+     "value": null,
+     "value_text": "copper",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "insulating_fluid": {
+     "found": true,
+     "quote": "Insulating fluid: natural ester",
+     "value": null,
+     "value_text": "natural ester",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "basic_impulse_level": {
+     "found": true,
+     "quote": "Primary BIL: 150 kV",
+     "value": 150,
+     "value_text": null,
+     "unit": "kV",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "impedance": {
+     "found": true,
+     "quote": "Impedance: 5.75 percent",
+     "value": 5.75,
+     "value_text": null,
+     "unit": "percent",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "sound_level": {
+     "found": true,
+     "quote": "Sound level: 66 dB",
+     "value": 66,
+     "value_text": null,
+     "unit": "dB",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "efficiency_standard": {
+     "found": true,
+     "quote": "Efficiency: complies with DOE 10 CFR 431",
+     "value": null,
+     "value_text": "DOE 10 CFR 431",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "impulse_test_reports": {
+     "found": false,
+     "quote": null,
+     "value": null,
+     "value_text": null,
+     "unit": null,
+     "locator": null,
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 24 months from energization.",
+     "value": 24,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_bushings": {
+     "found": false,
+     "quote": null,
+     "value": null,
+     "value_text": null,
+     "unit": null,
+     "locator": null,
+     "judgement": null
+    }
+   }
+  }
+ },
+ "expected": {
+  "headline_rank": [
+   "bid_kestrel.pdf",
+   "bid_meridian.pdf",
+   "bid_quarry.pdf",
+   "bid_ridgeline.pdf",
+   "bid_osprey.pdf",
+   "bid_pinecrest.pdf",
+   "bid_harbor.pdf",
+   "bid_northgate.pdf"
+  ],
+  "leveled_mid": {
+   "bid_harbor.pdf": 567000.0,
+   "bid_kestrel.pdf": 523000.0,
+   "bid_meridian.pdf": 508000.0,
+   "bid_northgate.pdf": 609000.0,
+   "bid_osprey.pdf": 548000.0,
+   "bid_pinecrest.pdf": 552000.0,
+   "bid_quarry.pdf": 518500.0,
+   "bid_ridgeline.pdf": 533000.0
+  },
+  "lower_bound": [
+   "bid_pinecrest.pdf"
+  ],
+  "leveled_rank": [
+   "bid_meridian.pdf",
+   "bid_quarry.pdf",
+   "bid_kestrel.pdf",
+   "bid_ridgeline.pdf",
+   "bid_osprey.pdf",
+   "bid_pinecrest.pdf",
+   "bid_harbor.pdf",
+   "bid_northgate.pdf"
+  ],
+  "arithmetic_mismatch": [
+   "bid_osprey.pdf"
+  ],
+  "internal_contradiction": [
+   "bid_ridgeline.pdf"
+  ],
+  "submittal_harbor_statuses": {},
+  "submittal_northgate_statuses": {
+   "missing": [
+    "spare_bushings"
+   ]
+  },
+  "submittal_meridian_statuses": {
+   "deviates": [
+    "winding_material",
+    "insulating_fluid"
+   ]
+  },
+  "submittal_kestrel_statuses": {
+   "deviates": [
+    "sound_level"
+   ],
+   "missing": [
+    "impulse_test_reports",
+    "spare_bushings"
+   ]
+  }
+ }
+}

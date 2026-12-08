@@ -1,0 +1,29 @@
+Section — Bus Duct System (3000 A, 200 ft)
+Specification
+
+PART 1 — GENERAL
+
+1.1 SCOPE
+This section specifies a complete bus duct system (3000 a, 200 ft) system.
+All equipment shall be new and shall conform to this specification.
+Refer to scope items for required deliverables:
+      B1: 3000 A plug-in bus duct, 480 V, 200 ft run complete with end closures
+      B2: 12 plug-in units, 100–800 A as scheduled
+      B3: Installation supervision and commissioning support, one day
+      B4: Factory test with certified test report
+      B5: 24-month warranty from energization
+      B6: Freight and delivery to site (FOB jobsite)
+
+
+PART 2 — SPECIFICATIONS
+
+2.1.A  Bus duct shall be rated not less than 3000 A continuous.
+2.1.B  Bus duct shall be rated 480 V, 3-phase, 4-wire.
+2.1.C  Bus duct run shall be not less than 200 feet.
+2.2.A  Bus duct shall include not less than 12 plug-in units as scheduled.
+
+PART 3 — SPECIFICATIONS
+
+3.1.A  Warranty shall be not less than 24 months from energization.
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

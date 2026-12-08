@@ -1,0 +1,12 @@
+Jasper Controls — Product Data Submittal
+
+Jasper Controls submits the following product data for the engineer of record's review.
+
+VOLTAGE: Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz
+INTERRUPTING_RATING_KAIC: Short-circuit interrupting rating: 65 kAIC at 480 V
+COMBINATION_STARTERS: 6 combination motor starter buckets, NEMA sizes 1-5
+FEEDER_BREAKERS: 4 feeder circuit breaker sections, 100-400A molded case
+NETWORK_INTERFACE: Ethernet monitoring and control interface: EtherNet/IP, included
+WARRANTY_MONTHS: Warranty: 24 months from date of energization
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

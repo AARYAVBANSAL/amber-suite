@@ -1,0 +1,41 @@
+{
+  "project_id": "HARBOR-DATA",
+  "package_id": "HARBOR-DATA-27-25-00",
+  "package_name": "Bus Duct System (3000 A, 200 ft)",
+  "scope_items": [
+    {
+      "id": "B1",
+      "description": "3000 A plug-in bus duct, 480 V, 200 ft run complete with end closures",
+      "required": true
+    },
+    {
+      "id": "B2",
+      "description": "12 plug-in units, 100\u2013800 A as scheduled",
+      "required": true
+    },
+    {
+      "id": "B3",
+      "description": "Installation supervision and commissioning support, one day",
+      "required": true
+    },
+    {
+      "id": "B4",
+      "description": "Factory test with certified test report",
+      "required": true
+    },
+    {
+      "id": "B5",
+      "description": "24-month warranty from energization",
+      "required": true
+    },
+    {
+      "id": "B6",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-10-01",
+  "order_by_date": "2027-04-01",
+  "budget_usd": 320000,
+  "as_of": "2026-12-07"
+}

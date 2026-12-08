@@ -1,0 +1,26 @@
+Beacon Generator Systems — Quotation BGS-5912
+
+Beacon Generator Systems submits this quotation for the Data Center Alpha Emergency Generator Package.
+
+PROPOSAL SUMMARY
+
+  Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete: USD 322,000
+  Sub-base fuel tank, 500 gallons, integral with generator: USD 12,000
+  Factory acceptance test with certified test report: USD 4,500
+  Site startup and commissioning, one day: USD 3,000
+  Warranty, 24 months from commissioning date: USD 1,500
+  Freight and delivery FOB jobsite: USD 7,000
+
+TOTAL LUMP SUM PRICE (base scope): USD 350,000
+
+Lead time: 20 weeks from release for fabrication.
+
+OPTIONAL ADDERS
+  Automatic transfer switch (ATS), 4000 A bypass isolation, add: USD 24,000.
+  NEMA 3R outdoor sound-attenuated enclosure, add: USD 19,000.
+
+TERMS AND CONDITIONS
+Automatic transfer switch (ATS), 4000 A bypass isolation, is excluded from base price. Optional adder: USD 24,000.
+NEMA 3R outdoor enclosure is excluded from base price. Optional adder: USD 19,000.
+Prices are valid for 45 days.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

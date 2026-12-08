@@ -1,0 +1,24 @@
+Echo Electric Group — Quotation EEG-26-1105
+
+Echo Electric Group submits the following quotation for the Data Center Alpha Emergency Generator System.
+
+PROPOSAL SUMMARY
+
+  Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete: USD 326,000
+  Automatic transfer switch, 4000 A bypass isolation: USD 25,500
+  Sub-base fuel tank, 500 gallons: USD 11,000
+  NEMA 3R outdoor enclosure, sound-attenuated: USD 14,000
+  Factory acceptance test with certified test report: USD 4,000
+  Site startup and commissioning, one day: USD 2,500
+  Warranty, 24 months from commissioning: USD 1,000
+
+TOTAL LUMP SUM PRICE (base scope): USD 384,000
+
+Lead time: 19 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Pricing is FOB factory. Freight and delivery to site is by the buyer.
+Prices are valid for 30 days.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

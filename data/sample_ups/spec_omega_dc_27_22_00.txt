@@ -1,0 +1,34 @@
+Section — UPS System (500 kVA)
+Specification
+
+PART 1 — GENERAL
+
+1.1 SCOPE
+This section specifies a complete ups system (500 kva) system.
+All equipment shall be new and shall conform to this specification.
+Refer to scope items for required deliverables:
+      U1: 500 kVA online double-conversion UPS module, 480 V input, 480 V output
+      U2: Battery cabinets for minimum 10-minute runtime at 400 kW load
+      U3: Maintenance bypass switch, 500 kVA
+      U4: Remote monitoring panel with SNMP interface
+      U5: Factory acceptance test with certified test report
+      U6: Site startup and commissioning
+      U7: 24-month warranty from commissioning
+      U8: Freight and delivery to site (FOB jobsite)
+
+
+PART 2 — SPECIFICATIONS
+
+2.1.A  UPS shall be rated not less than 500 kVA.
+2.1.B  UPS shall be online double-conversion topology.
+2.1.C  Input voltage shall be 480 V, 3-phase.
+2.2.A  Battery system shall provide not less than 10 minutes runtime at 400 kW load.
+2.2.B  Battery system shall provide not less than 10 minutes runtime at 400 kW load.
+2.3.A  A maintenance bypass switch shall be provided.
+2.4.A  Remote monitoring panel shall include SNMP interface.
+
+PART 3 — SPECIFICATIONS
+
+3.1.A  Warranty shall be not less than 24 months from commissioning.
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

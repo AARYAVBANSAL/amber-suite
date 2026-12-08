@@ -1,0 +1,34 @@
+Echo Electric Group — Product Data Submittal
+Data Center Alpha Emergency Generator System
+Submittal prepared for: Engineer of Record, Data Center Alpha
+
+Echo Electric Group submits the following product data for the emergency generator system.
+
+GENERATOR SET
+Manufacturer: Echo Electric Group / engine by Cummins
+Rated standby power: 2000 kW at 0.8 power factor, 480 V, 3-phase, 4-wire, 60 Hz
+Engine: diesel-fueled, four-cycle, turbocharged
+NFPA 110: Level 1 compliant
+
+AUTOMATIC TRANSFER SWITCH
+Type: bypass isolation
+Rated current: 4000 A continuous
+Listed to: UL 1008
+Bypass isolation: included
+
+FUEL TANK
+Type: sub-base, double-wall, UL listed
+Capacity: 500 gallons
+
+ENCLOSURE
+Type: outdoor, weather-protective
+Rating: NEMA 3R
+Acoustic attenuation: included
+
+WARRANTY
+Duration: 24 months from date of commissioning
+
+TESTING
+Factory acceptance test: included with certified test report
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

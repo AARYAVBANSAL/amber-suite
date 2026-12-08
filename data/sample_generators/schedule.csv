@@ -1,0 +1,7 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+GEN-100,Generator submittal review and approval,2027-02-01,2027-02-22,
+GEN-110,Procure and deliver emergency generator system,2027-02-22,2027-07-15,GEN-100
+GEN-120,Site preparation — generator room slab and pad,2027-05-01,2027-07-30,
+GEN-130,Install emergency generator system,2027-07-30,2027-08-15,"GEN-110,GEN-120"
+GEN-140,"Site startup, commissioning and load bank test",2027-08-15,2027-09-01,GEN-130
+GEN-150,Final acceptance and turnover,2027-09-01,2027-10-01,GEN-140

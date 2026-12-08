@@ -1,0 +1,23 @@
+Northridge Electric — Quotation NE-2026-0882
+
+Northridge Electric submits this quotation for the Canyon Manufacturing MCC Package.
+
+PROPOSAL SUMMARY
+
+  MCC lineup, 480V, 65 kAIC, 6 combination starters, 4 feeder breakers, complete: USD 163,000
+  Ethernet monitoring and control interface, EtherNet/IP: USD 13,000
+  Factory acceptance test with certified test report: USD 5,500
+  Site startup and commissioning, two days: USD 5,000
+  Spare parts package: USD 3,500
+  Warranty, 24 months from energization: USD 2,000
+  Freight and delivery FOB jobsite: USD 7,500
+
+TOTAL LUMP SUM PRICE (base scope): USD 199,500
+
+Lead time: 28 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Prices valid 30 days.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

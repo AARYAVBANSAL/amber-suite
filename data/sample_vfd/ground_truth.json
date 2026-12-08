@@ -1,0 +1,593 @@
+{
+  "scope": [
+    {
+      "id": "V1",
+      "description": "10 variable frequency drives: 2 x 50 HP, 3 x 100 HP, 3 x 150 HP, 2 x 250 HP, 480 V, complete",
+      "required": true
+    },
+    {
+      "id": "V2",
+      "description": "Harmonic filters for all drives",
+      "required": true
+    },
+    {
+      "id": "V3",
+      "description": "Bypass switches for all 10 drives",
+      "required": true
+    },
+    {
+      "id": "V4",
+      "description": "Site startup and commissioning for all drives",
+      "required": true
+    },
+    {
+      "id": "V5",
+      "description": "24-month warranty from commissioning",
+      "required": true
+    },
+    {
+      "id": "V6",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_sunridge.txt": {
+      "vendor_name": "Sunridge Drive Systems",
+      "vendor_name_quote": "Sunridge Drive Systems is pleased to quote the following for the Sunrise Industrial VFD Package.",
+      "total_price": 254000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 254,000",
+      "lead_time_weeks": 16,
+      "lead_time_quote": "Lead time: 16 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "10 VFDs: 2x50HP, 3x100HP, 3x150HP, 2x250HP, 480V",
+          "amount": 192000,
+          "scope_ids": [
+            "V1"
+          ],
+          "is_optional_adder": false,
+          "quote": "10 VFDs: 2x50HP, 3x100HP, 3x150HP, 2x250HP, 480V: USD 192,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Harmonic filters for all 10 drives",
+          "amount": 38000,
+          "scope_ids": [
+            "V2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Harmonic filters for all 10 drives: USD 38,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning for all drives",
+          "amount": 12000,
+          "scope_ids": [
+            "V4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning for all drives: USD 12,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 4000,
+          "scope_ids": [
+            "V5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 8000,
+          "scope_ids": [
+            "V6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 8,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "V1",
+          "status": "included",
+          "quote": "10 VFDs: 2x50HP, 3x100HP, 3x150HP, 2x250HP, 480V"
+        },
+        {
+          "scope_id": "V2",
+          "status": "included",
+          "quote": "Harmonic filters for all 10 drives"
+        },
+        {
+          "scope_id": "V3",
+          "status": "excluded",
+          "quote": "Bypass switches are excluded from this proposal."
+        },
+        {
+          "scope_id": "V4",
+          "status": "included",
+          "quote": "Site startup and commissioning for all drives"
+        },
+        {
+          "scope_id": "V5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "V6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [
+        {
+          "text": "Bypass switches are excluded from this proposal.",
+          "scope_ids": [
+            "V3"
+          ],
+          "quote": "Bypass switches are excluded from this proposal.",
+          "locator": "p.1"
+        }
+      ],
+      "conditions": []
+    },
+    "bid_timberline.txt": {
+      "vendor_name": "Timberline Electric",
+      "vendor_name_quote": "Timberline Electric submits this quotation for the Sunrise Industrial Variable Frequency Drive Package.",
+      "total_price": 295000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 295,000",
+      "lead_time_weeks": 18,
+      "lead_time_quote": "Lead time: 18 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP",
+          "amount": 198000,
+          "scope_ids": [
+            "V1"
+          ],
+          "is_optional_adder": false,
+          "quote": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP: USD 198,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Harmonic filters, 10 units",
+          "amount": 39000,
+          "scope_ids": [
+            "V2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Harmonic filters, 10 units: USD 39,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Bypass switches, 10 units",
+          "amount": 42000,
+          "scope_ids": [
+            "V3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Bypass switches, 10 units: USD 42,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, all drives",
+          "amount": 11000,
+          "scope_ids": [
+            "V4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, all drives: USD 11,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months",
+          "amount": 4000,
+          "scope_ids": [
+            "V5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight to site",
+          "amount": 8500,
+          "scope_ids": [
+            "V6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight to site: USD 8,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "V1",
+          "status": "included",
+          "quote": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP"
+        },
+        {
+          "scope_id": "V2",
+          "status": "included",
+          "quote": "Harmonic filters, 10 units"
+        },
+        {
+          "scope_id": "V3",
+          "status": "included",
+          "quote": "Bypass switches, 10 units"
+        },
+        {
+          "scope_id": "V4",
+          "status": "included",
+          "quote": "Startup and commissioning, all drives"
+        },
+        {
+          "scope_id": "V5",
+          "status": "included",
+          "quote": "Warranty, 24 months"
+        },
+        {
+          "scope_id": "V6",
+          "status": "included",
+          "quote": "Freight to site"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_upland.txt": {
+      "vendor_name": "Upland Drive Technologies",
+      "vendor_name_quote": "Upland Drive Technologies is pleased to propose the following for the Sunrise Industrial VFD Package.",
+      "total_price": 316000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 316,000",
+      "lead_time_weeks": 20,
+      "lead_time_quote": "Lead time: 20 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "10 variable frequency drives, 480V, 2x50HP, 3x100HP, 3x150HP, 2x250HP",
+          "amount": 205000,
+          "scope_ids": [
+            "V1"
+          ],
+          "is_optional_adder": false,
+          "quote": "10 variable frequency drives, 480V, 2x50HP, 3x100HP, 3x150HP, 2x250HP: USD 205,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Harmonic filters, 10 units, all drives",
+          "amount": 41000,
+          "scope_ids": [
+            "V2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Harmonic filters, 10 units, all drives: USD 41,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Bypass switches, 10 units, all drives",
+          "amount": 44000,
+          "scope_ids": [
+            "V3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Bypass switches, 10 units, all drives: USD 44,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning for all 10 drives",
+          "amount": 12500,
+          "scope_ids": [
+            "V4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning for all 10 drives: USD 12,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 4500,
+          "scope_ids": [
+            "V5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 9000,
+          "scope_ids": [
+            "V6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 9,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "V1",
+          "status": "included",
+          "quote": "10 variable frequency drives, 480V, 2x50HP, 3x100HP, 3x150HP, 2x250HP"
+        },
+        {
+          "scope_id": "V2",
+          "status": "included",
+          "quote": "Harmonic filters, 10 units, all drives"
+        },
+        {
+          "scope_id": "V3",
+          "status": "included",
+          "quote": "Bypass switches, 10 units, all drives"
+        },
+        {
+          "scope_id": "V4",
+          "status": "included",
+          "quote": "Site startup and commissioning for all 10 drives"
+        },
+        {
+          "scope_id": "V5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "V6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_valley.txt": {
+      "vendor_name": "Valley Industrial Drives",
+      "vendor_name_quote": "Valley Industrial Drives offers the following for the Sunrise Industrial VFD System.",
+      "total_price": 328500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 328,500",
+      "lead_time_weeks": 22,
+      "lead_time_quote": "Lead time: 22 weeks from release for fabrication.",
+      "validity_days": 30,
+      "line_items": [
+        {
+          "description": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP, complete",
+          "amount": 212000,
+          "scope_ids": [
+            "V1"
+          ],
+          "is_optional_adder": false,
+          "quote": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP, complete: USD 212,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Harmonic filters for all 10 drives",
+          "amount": 42500,
+          "scope_ids": [
+            "V2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Harmonic filters for all 10 drives: USD 42,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Bypass switches for all 10 drives",
+          "amount": 46000,
+          "scope_ids": [
+            "V3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Bypass switches for all 10 drives: USD 46,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, all drives, two days",
+          "amount": 13500,
+          "scope_ids": [
+            "V4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, all drives, two days: USD 13,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 5000,
+          "scope_ids": [
+            "V5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 9500,
+          "scope_ids": [
+            "V6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 9,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "V1",
+          "status": "included",
+          "quote": "10 VFDs, 480V: 2x50HP, 3x100HP, 3x150HP, 2x250HP, complete"
+        },
+        {
+          "scope_id": "V2",
+          "status": "included",
+          "quote": "Harmonic filters for all 10 drives"
+        },
+        {
+          "scope_id": "V3",
+          "status": "included",
+          "quote": "Bypass switches for all 10 drives"
+        },
+        {
+          "scope_id": "V4",
+          "status": "included",
+          "quote": "Startup and commissioning, all drives, two days"
+        },
+        {
+          "scope_id": "V5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "V6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "drive_count",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 10,
+      "value_text": null,
+      "unit": "units",
+      "mandatory": true,
+      "quote": "Ten variable frequency drives shall be provided as scheduled.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "drive_voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "Drives shall be rated 480 V, 3-phase.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "harmonic_filters",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "Harmonic filters shall be provided for all drives.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.3.A",
+      "attribute": "bypass_switches",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "Bypass switches shall be provided for all drives.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from commissioning.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_upland.txt": {
+      "vendor_marker": "Upland Drive Technologies",
+      "claims": {
+        "drive_count": {
+          "found": true,
+          "quote": "10 variable frequency drives, 480V, 2x50HP, 3x100HP, 3x150HP, 2x250HP",
+          "value": 10,
+          "value_text": null,
+          "unit": "units",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "drive_voltage": {
+          "found": true,
+          "quote": "Drive voltage: 480 V, 3-phase, 60 Hz",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "harmonic_filters": {
+          "found": true,
+          "quote": "Harmonic filters: included for all 10 drives",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "bypass_switches": {
+          "found": true,
+          "quote": "Bypass switches: included for all 10 drives",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Warranty: 24 months from commissioning date",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_sunridge.txt",
+      "bid_timberline.txt",
+      "bid_upland.txt",
+      "bid_valley.txt"
+    ],
+    "leveled_mid": {
+      "bid_sunridge.txt": 298000,
+      "bid_timberline.txt": 295000,
+      "bid_upland.txt": 316000,
+      "bid_valley.txt": 328500
+    },
+    "leveled_rank": [
+      "bid_timberline.txt",
+      "bid_sunridge.txt",
+      "bid_upland.txt",
+      "bid_valley.txt"
+    ],
+    "arithmetic_mismatch": [
+      "bid_timberline.txt"
+    ],
+    "submittal_upland_statuses": {}
+  }
+}

@@ -1,0 +1,14 @@
+Falcon Power Systems — Product Data Submittal
+
+Falcon Power Systems submits the following product data for the engineer of record's review.
+
+UPS_KVA: 500 kVA online double-conversion UPS, 480V in/out
+UPS_TOPOLOGY: Topology: online double-conversion
+INPUT_VOLTAGE: Input voltage: 480 V, 3-phase, 60 Hz
+BATTERY_RUNTIME_KW: Battery runtime: 10 minutes at 400 kW load
+BATTERY_RUNTIME_MIN: Battery runtime: 10 minutes at 400 kW load
+BYPASS_SWITCH: Maintenance bypass switch: 500 kVA, included
+MONITORING_PROTOCOL: Remote monitoring: SNMP interface included
+WARRANTY_MONTHS: Warranty: 24 months from commissioning date
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

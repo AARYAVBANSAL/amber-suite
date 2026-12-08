@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amber-suite"
+version = "0.1.0"
+description = "Procurement specialist agents (bid leveling, spec/submittal compliance, delivery risk) callable by Amber over MCP"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.5",
+  "mcp>=1.2",
+  "anthropic>=0.40",
+  "httpx>=0.27",
+  "pypdf>=4.0",
+  "openpyxl>=3.1",
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4"]
+ui = ["starlette>=0.37", "uvicorn>=0.29", "python-multipart>=0.0.9"]
+ocr = ["docling>=2.5"]
+calibrate = ["mapie>=1.6", "scikit-learn>=1.3"]
+gemini = ["google-genai>=1.0"]
+
+[project.scripts]
+amber-suite = "amber_suite.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["amber_suite*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore::DeprecationWarning:docling",
+  "ignore::DeprecationWarning:pydantic",
+]

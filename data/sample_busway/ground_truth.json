@@ -1,0 +1,494 @@
+{
+  "scope": [
+    {
+      "id": "B1",
+      "description": "3000 A plug-in bus duct, 480 V, 200 ft run complete with end closures",
+      "required": true
+    },
+    {
+      "id": "B2",
+      "description": "12 plug-in units, 100\u2013800 A as scheduled",
+      "required": true
+    },
+    {
+      "id": "B3",
+      "description": "Installation supervision and commissioning support, one day",
+      "required": true
+    },
+    {
+      "id": "B4",
+      "description": "Factory test with certified test report",
+      "required": true
+    },
+    {
+      "id": "B5",
+      "description": "24-month warranty from energization",
+      "required": true
+    },
+    {
+      "id": "B6",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_oakwood.txt": {
+      "vendor_name": "Oakwood Busway",
+      "vendor_name_quote": "Oakwood Busway is pleased to quote the following for the Harbor Data Center Bus Duct Package.",
+      "total_price": 283000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 283,000",
+      "lead_time_weeks": 28,
+      "lead_time_quote": "Lead time: 28 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "3000A plug-in bus duct, 480V, 200 ft run with end closures",
+          "amount": 218000,
+          "scope_ids": [
+            "B1"
+          ],
+          "is_optional_adder": false,
+          "quote": "3000A plug-in bus duct, 480V, 200 ft run with end closures: USD 218,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "12 plug-in units, 100-800A, as scheduled",
+          "amount": 46000,
+          "scope_ids": [
+            "B2"
+          ],
+          "is_optional_adder": false,
+          "quote": "12 plug-in units, 100-800A, as scheduled: USD 46,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Installation supervision and commissioning, one day",
+          "amount": 5000,
+          "scope_ids": [
+            "B3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Installation supervision and commissioning, one day: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified test report",
+          "amount": 6500,
+          "scope_ids": [
+            "B4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified test report: USD 6,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 2000,
+          "scope_ids": [
+            "B5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 11500,
+          "scope_ids": [
+            "B6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 11,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "B1",
+          "status": "included",
+          "quote": "3000A plug-in bus duct, 480V, 200 ft run with end closures"
+        },
+        {
+          "scope_id": "B2",
+          "status": "included",
+          "quote": "12 plug-in units, 100-800A, as scheduled"
+        },
+        {
+          "scope_id": "B3",
+          "status": "included",
+          "quote": "Installation supervision and commissioning, one day"
+        },
+        {
+          "scope_id": "B4",
+          "status": "included",
+          "quote": "Factory test with certified test report"
+        },
+        {
+          "scope_id": "B5",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "B6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_pineview.txt": {
+      "vendor_name": "Pineview Power Products",
+      "vendor_name_quote": "Pineview Power Products submits this quotation for the Harbor Data Center Bus Duct System.",
+      "total_price": 274000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 274,000",
+      "lead_time_weeks": 24,
+      "lead_time_quote": "Lead time: 24 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "3000A plug-in bus duct, 480V, 200 linear ft, end closures included",
+          "amount": 208000,
+          "scope_ids": [
+            "B1"
+          ],
+          "is_optional_adder": false,
+          "quote": "3000A plug-in bus duct, 480V, 200 linear ft, end closures included: USD 208,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "12 plug-in units, mixed ampere ratings as per schedule",
+          "amount": 43000,
+          "scope_ids": [
+            "B2"
+          ],
+          "is_optional_adder": false,
+          "quote": "12 plug-in units, mixed ampere ratings as per schedule: USD 43,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Installation supervision and commissioning support, one day",
+          "amount": 4500,
+          "scope_ids": [
+            "B3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Installation supervision and commissioning support, one day: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified test report",
+          "amount": 6000,
+          "scope_ids": [
+            "B4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified test report: USD 6,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 2000,
+          "scope_ids": [
+            "B5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 10500,
+          "scope_ids": [
+            "B6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 10,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "B1",
+          "status": "included",
+          "quote": "3000A plug-in bus duct, 480V, 200 linear ft, end closures included"
+        },
+        {
+          "scope_id": "B2",
+          "status": "included",
+          "quote": "12 plug-in units, mixed ampere ratings as per schedule"
+        },
+        {
+          "scope_id": "B3",
+          "status": "included",
+          "quote": "Installation supervision and commissioning support, one day"
+        },
+        {
+          "scope_id": "B4",
+          "status": "included",
+          "quote": "Factory test with certified test report"
+        },
+        {
+          "scope_id": "B5",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "B6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_ridgeline.txt": {
+      "vendor_name": "Ridgeline Electrical",
+      "vendor_name_quote": "Ridgeline Electrical offers the following quotation for the Harbor Data Center Bus Duct Package.",
+      "total_price": 262000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 262,000",
+      "lead_time_weeks": 20,
+      "lead_time_quote": "Lead time: 20 weeks from release for fabrication.",
+      "validity_days": 10,
+      "line_items": [
+        {
+          "description": "3000A plug-in busway, 480V, 200 ft, with end hardware",
+          "amount": 199000,
+          "scope_ids": [
+            "B1"
+          ],
+          "is_optional_adder": false,
+          "quote": "3000A plug-in busway, 480V, 200 ft, with end hardware: USD 199,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "12 plug-in units per schedule, 100-800A ratings",
+          "amount": 42000,
+          "scope_ids": [
+            "B2"
+          ],
+          "is_optional_adder": false,
+          "quote": "12 plug-in units per schedule, 100-800A ratings: USD 42,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Commissioning support, one day",
+          "amount": 4000,
+          "scope_ids": [
+            "B3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Commissioning support, one day: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified report",
+          "amount": 5500,
+          "scope_ids": [
+            "B4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified report: USD 5,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from energization",
+          "amount": 1500,
+          "scope_ids": [
+            "B5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from energization: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery to site",
+          "amount": 10000,
+          "scope_ids": [
+            "B6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery to site: USD 10,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "B1",
+          "status": "included",
+          "quote": "3000A plug-in busway, 480V, 200 ft, with end hardware"
+        },
+        {
+          "scope_id": "B2",
+          "status": "included",
+          "quote": "12 plug-in units per schedule, 100-800A ratings"
+        },
+        {
+          "scope_id": "B3",
+          "status": "included",
+          "quote": "Commissioning support, one day"
+        },
+        {
+          "scope_id": "B4",
+          "status": "included",
+          "quote": "Factory test with certified report"
+        },
+        {
+          "scope_id": "B5",
+          "status": "included",
+          "quote": "Warranty, 24 months from energization"
+        },
+        {
+          "scope_id": "B6",
+          "status": "included",
+          "quote": "Freight and delivery to site"
+        }
+      ],
+      "exclusions": [],
+      "conditions": [
+        {
+          "text": "Price valid 10 days only",
+          "category": "commercial",
+          "impact": "high",
+          "quote": "This quotation is valid for 10 days from date above.",
+          "locator": "p.1"
+        }
+      ]
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "ampere_rating",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 3000,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "quote": "Bus duct shall be rated not less than 3000 A continuous.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "Bus duct shall be rated 480 V, 3-phase, 4-wire.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.C",
+      "attribute": "run_length_ft",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 200,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "quote": "Bus duct run shall be not less than 200 feet.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "plug_in_units",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 12,
+      "value_text": null,
+      "unit": "units",
+      "mandatory": true,
+      "quote": "Bus duct shall include not less than 12 plug-in units as scheduled.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from energization.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_pineview.txt": {
+      "vendor_marker": "Pineview Power Products",
+      "claims": {
+        "ampere_rating": {
+          "found": true,
+          "quote": "3000A plug-in bus duct, 480V, 200 linear ft, end closures included",
+          "value": 3000,
+          "value_text": null,
+          "unit": "A",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "voltage": {
+          "found": true,
+          "quote": "Rated voltage: 480V, 3-phase, 4-wire, 60 Hz",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "run_length_ft": {
+          "found": true,
+          "quote": "Run length: 200 linear feet",
+          "value": 200,
+          "value_text": null,
+          "unit": "ft",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "plug_in_units": {
+          "found": true,
+          "quote": "12 plug-in units, mixed ampere ratings as per schedule",
+          "value": 12,
+          "value_text": null,
+          "unit": "units",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Warranty: 24 months from energization",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_ridgeline.txt",
+      "bid_pineview.txt",
+      "bid_oakwood.txt"
+    ],
+    "leveled_mid": {
+      "bid_oakwood.txt": 283000,
+      "bid_pineview.txt": 274000,
+      "bid_ridgeline.txt": 262000
+    },
+    "leveled_rank": [
+      "bid_ridgeline.txt",
+      "bid_pineview.txt",
+      "bid_oakwood.txt"
+    ],
+    "arithmetic_mismatch": [
+      "bid_oakwood.txt"
+    ],
+    "submittal_pineview_statuses": {}
+  }
+}

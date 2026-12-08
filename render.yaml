@@ -1,0 +1,49 @@
+services:
+  - type: web
+    name: amber-suite
+    runtime: python
+    plan: free
+    buildCommand: pip install -e ".[ui,gemini]"
+    startCommand: amber-suite ui
+    healthCheckPath: /health
+
+    envVars:
+      # ── model selection ───────────────────────────────────────────────────
+      - key: AMBER_LLM_BACKEND
+        value: gemini
+
+      - key: AMBER_MODEL
+        value: gemini-2.0-flash
+
+      # ── secrets (set in Render dashboard — never put real values here) ───
+      - key: AMBER_API_KEY
+        sync: false          # paste your Google AI Studio key in the dashboard
+
+      - key: AMBER_ACCESS_CODE
+        sync: false          # optional: a password visitors must enter before running live analysis
+                             # leave blank (empty string) for open access
+
+      # ── cost display in report footer ─────────────────────────────────────
+      # Gemini 2.0 Flash prices as of 2025 (USD per million tokens)
+      - key: AMBER_PRICE_IN_PER_MTOK
+        value: "0.075"
+
+      - key: AMBER_PRICE_OUT_PER_MTOK
+        value: "0.30"
+
+      # ── guardrails ────────────────────────────────────────────────────────
+      - key: AMBER_RATE_LIMIT
+        value: "5"           # live runs per visitor IP per hour
+
+      - key: AMBER_MAX_UPLOAD_MB
+        value: "50"          # keep under Render free-tier memory ceiling
+
+      # ── LLM disk cache (saves quota on repeated identical calls) ─────────
+      - key: AMBER_CACHE_DIR
+        value: /tmp/amber_llm_cache
+        # Note: Render's free tier has ephemeral disk — cache clears on restart.
+        # This still saves quota within a single session (e.g. demo reruns).
+
+      # ── Python version ────────────────────────────────────────────────────
+      - key: PYTHON_VERSION
+        value: "3.11"

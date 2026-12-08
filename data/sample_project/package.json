@@ -1,0 +1,46 @@
+{
+  "project_id": "ALPHA",
+  "package_id": "ALPHA-26-24-13",
+  "package_name": "480 V Switchgear Package",
+  "scope_items": [
+    {
+      "id": "S1",
+      "description": "480 V, 3-phase, 3000 A switchgear lineup, complete",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "description": "Factory witness testing with owner attendance",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "description": "Seismic certification per IBC",
+      "required": true
+    },
+    {
+      "id": "S4",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    },
+    {
+      "id": "S5",
+      "description": "Field startup and commissioning assistance",
+      "required": true
+    },
+    {
+      "id": "S6",
+      "description": "Revenue-grade power metering, accuracy class 0.2",
+      "required": true
+    },
+    {
+      "id": "S7",
+      "description": "24-month warranty from energization",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-09-01",
+  "order_by_date": "2026-12-15",
+  "budget_usd": 480000,
+  "as_of": "2026-12-01"
+}

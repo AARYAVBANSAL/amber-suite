@@ -1,0 +1,11 @@
+Pineview Power Products — Product Data Submittal
+
+Pineview Power Products submits the following product data for the engineer of record's review.
+
+AMPERE_RATING: 3000A plug-in bus duct, 480V, 200 linear ft, end closures included
+VOLTAGE: Rated voltage: 480V, 3-phase, 4-wire, 60 Hz
+RUN_LENGTH_FT: Run length: 200 linear feet
+PLUG_IN_UNITS: 12 plug-in units, mixed ampere ratings as per schedule
+WARRANTY_MONTHS: Warranty: 24 months from energization
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

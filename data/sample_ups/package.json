@@ -1,0 +1,51 @@
+{
+  "project_id": "OMEGA-DC",
+  "package_id": "OMEGA-DC-27-22-00",
+  "package_name": "UPS System (500 kVA)",
+  "scope_items": [
+    {
+      "id": "U1",
+      "description": "500 kVA online double-conversion UPS module, 480 V input, 480 V output",
+      "required": true
+    },
+    {
+      "id": "U2",
+      "description": "Battery cabinets for minimum 10-minute runtime at 400 kW load",
+      "required": true
+    },
+    {
+      "id": "U3",
+      "description": "Maintenance bypass switch, 500 kVA",
+      "required": true
+    },
+    {
+      "id": "U4",
+      "description": "Remote monitoring panel with SNMP interface",
+      "required": true
+    },
+    {
+      "id": "U5",
+      "description": "Factory acceptance test with certified test report",
+      "required": true
+    },
+    {
+      "id": "U6",
+      "description": "Site startup and commissioning",
+      "required": true
+    },
+    {
+      "id": "U7",
+      "description": "24-month warranty from commissioning",
+      "required": true
+    },
+    {
+      "id": "U8",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-11-01",
+  "order_by_date": "2027-03-01",
+  "budget_usd": 320000,
+  "as_of": "2026-12-07"
+}

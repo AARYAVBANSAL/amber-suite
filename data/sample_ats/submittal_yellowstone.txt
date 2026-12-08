@@ -1,0 +1,12 @@
+Yellowstone Transfer Systems — Product Data Submittal
+
+Yellowstone Transfer Systems submits the following product data for the engineer of record's review.
+
+ATS_AMP_RATING: 4000A automatic transfer switch, bypass isolation, 480V, 3-phase, NEMA 3R
+ATS_VOLTAGE: Voltage: 480 V, 3-phase
+ATS_TYPE: Type: bypass isolation
+ENCLOSURE_RATING: Enclosure: NEMA 3R outdoor rated
+REMOTE_ANNUNCIATOR: Remote annunciator panel with status indicators: included
+WARRANTY_MONTHS: Warranty: 24 months from commissioning
+
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

@@ -1,0 +1,6 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+ATS-100,ATS submittal review and approval,2027-05-15,2027-06-05,
+ATS-110,Procure and deliver automatic transfer switch,2027-06-05,2027-08-01,ATS-100
+ATS-120,Electrical room preparation,2027-06-15,2027-07-30,
+ATS-130,Install and wire transfer switch,2027-08-01,2027-08-10,"ATS-110,ATS-120"
+ATS-140,"ATS startup, commissioning and testing",2027-08-10,2027-08-15,ATS-130

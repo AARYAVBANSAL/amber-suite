@@ -1,0 +1,24 @@
+Ironvale Electric — Proposal IVE-2026-1109
+
+Ironvale Electric offers the following for the Omega Data Center UPS System.
+
+PROPOSAL SUMMARY
+
+  500 kVA double-conversion UPS module, 480V in/out: USD 151,000
+  Battery cabinets, 10-min runtime at 400 kW: USD 64,000
+  Maintenance bypass switch, 500 kVA: USD 14,500
+  Remote monitoring, SNMP: USD 8,500
+  Factory acceptance test: USD 5,500
+  Startup and commissioning, one day: USD 4,500
+  Warranty, 24 months from commissioning: USD 2,000
+  Freight and delivery FOB jobsite: USD 7,000
+
+TOTAL LUMP SUM PRICE (base scope): USD 257,000
+
+Lead time: 24 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Prices valid 45 days.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

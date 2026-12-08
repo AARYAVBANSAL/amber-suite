@@ -1,0 +1,71 @@
+====================================================================
+  Amber Procurement Suite  –  story demo  (offline / --oracle)
+====================================================================
+!! All extraction answered from ground_truth.json (offline check).
+   Deterministic logic is real; LLM extraction is scripted.
+
+STEP 1 / 5  Switchgear package — 3 bids
+
+────────────────────────────────────────────────────────────────────
+
+Decision:  human_decision
+Recommended vendor:  —
+Top action:  Cobalt Electric Manufacturing: do not award as submitted; open items: bus_material (deviates, major)
+Options: 2
+
+────────────────────────────────────────────────────────────────────
+
+STEP 2 / 5  Learning loop — record delivery + correction
+
+────────────────────────────────────────────────────────────────────
+
+Amber Procurement — Accuracy Report
+============================================
+Deliveries recorded: 1  on-time rate: 100%
+
+Per-vendor prediction error (actual − promised weeks):
+  Brightline                     n=1  mean=-2.0wk  median=-2.0wk
+
+Human corrections: 1
+  switchgear-pkg-001: 1 correction(s)
+    'human_decision' → 'Brightline'  (Only compliant bid; delay cost accepted at board level)
+
+────────────────────────────────────────────────────────────────────
+
+STEP 3 / 5  Lead-time prediction (no PO history → needs_human)
+
+────────────────────────────────────────────────────────────────────
+
+Category:  switchgear_mv
+Status:    needs_human
+Need-by risk:  insufficient_data
+Drivers:
+  - Custom engineering: each assembly is quote-and-build to order
+  - Medium-voltage breaker availability (Siemens, ABB, Eaton)
+  - Bus bar, relay and instrumentation lead times
+
+────────────────────────────────────────────────────────────────────
+
+STEP 4 / 5  Vendor prequalification — Alder
+
+────────────────────────────────────────────────────────────────────
+
+Recommendation:  do_not_qualify
+Score:  0.48
+Summary:  Alder fails 1 scored dimension(s). Do not invite to bid until disqualifiers are resolved.
+
+────────────────────────────────────────────────────────────────────
+
+STEP 5 / 5  Transformer package — 8 bids
+
+────────────────────────────────────────────────────────────────────
+
+Decision:  recommend
+Recommended vendor:  Northgate Magnetics
+Bids leveled:  8
+Top action:  Pinecrest Transformers: request the product submittal and a price for 24-month warranty from energiz
+
+────────────────────────────────────────────────────────────────────
+
+Story demo complete — all steps ran offline.
+

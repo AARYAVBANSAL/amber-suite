@@ -1,0 +1,973 @@
+{
+ "scope": [
+  {
+   "id": "S1",
+   "description": "480 V, 3-phase, 3000 A switchgear lineup, complete",
+   "required": true
+  },
+  {
+   "id": "S2",
+   "description": "Factory witness testing with owner attendance",
+   "required": true
+  },
+  {
+   "id": "S3",
+   "description": "Seismic certification per IBC",
+   "required": true
+  },
+  {
+   "id": "S4",
+   "description": "Freight and delivery to site (FOB jobsite)",
+   "required": true
+  },
+  {
+   "id": "S5",
+   "description": "Field startup and commissioning assistance",
+   "required": true
+  },
+  {
+   "id": "S6",
+   "description": "Revenue-grade power metering, accuracy class 0.2",
+   "required": true
+  },
+  {
+   "id": "S7",
+   "description": "24-month warranty from energization",
+   "required": true
+  }
+ ],
+ "bids": {
+  "bid_A.pdf": {
+   "vendor_name": "Alder Switchgear Co.",
+   "vendor_name_quote": "Alder Switchgear Co. is pleased to quote",
+   "total_price": 412000,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 412,000",
+   "lead_time_weeks": 36,
+   "lead_time_quote": "Standard lead time is 36 weeks from release for fabrication.",
+   "validity_days": 30,
+   "line_items": [
+    {
+     "description": "Switchgear lineup",
+     "amount": 372000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "480 V switchgear lineup, 3000 A bus, as specified: USD 372,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Metering",
+     "amount": 21000,
+     "scope_ids": [
+      "S6"
+     ],
+     "is_optional_adder": false,
+     "quote": "Revenue-grade power metering, class 0.2: USD 21,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Documentation",
+     "amount": 19000,
+     "scope_ids": [],
+     "is_optional_adder": false,
+     "quote": "Documentation, drawings and O&M manuals: USD 19,000",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "480 V switchgear lineup, 3000 A bus, as specified: USD 372,000"
+    },
+    {
+     "scope_id": "S2",
+     "status": "excluded",
+     "quote": "Factory witness testing is excluded. Routine factory tests are performed without customer attendance."
+    },
+    {
+     "scope_id": "S3",
+     "status": "excluded",
+     "quote": "Seismic certification is excluded and can be quoted on request."
+    },
+    {
+     "scope_id": "S4",
+     "status": "excluded",
+     "quote": "Pricing is FOB factory. Freight and delivery to site are by others."
+    },
+    {
+     "scope_id": "S5",
+     "status": "excluded",
+     "quote": "Field startup and commissioning services are excluded."
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Revenue-grade power metering, class 0.2: USD 21,000"
+    },
+    {
+     "scope_id": "S7",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization."
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Factory witness testing",
+     "scope_ids": [
+      "S2"
+     ],
+     "quote": "Factory witness testing is excluded. Routine factory tests are performed without customer attendance.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Seismic certification",
+     "scope_ids": [
+      "S3"
+     ],
+     "quote": "Seismic certification is excluded and can be quoted on request.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Freight to site (FOB factory)",
+     "scope_ids": [
+      "S4"
+     ],
+     "quote": "Pricing is FOB factory. Freight and delivery to site are by others.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Field startup and commissioning",
+     "scope_ids": [
+      "S5"
+     ],
+     "quote": "Field startup and commissioning services are excluded.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Price valid 30 days, then escalation",
+     "category": "commercial",
+     "impact": "high",
+     "quote": "Prices are valid for 30 days and are subject to escalation for orders released after that date.",
+     "locator": "p.2"
+    }
+   ]
+  },
+  "bid_B.pdf": {
+   "vendor_name": "Brightline Power Systems",
+   "vendor_name_quote": "Brightline Power Systems submits this proposal",
+   "total_price": 468500,
+   "total_quote": "TOTAL LUMP SUM PRICE (all items above): USD 468,500",
+   "lead_time_weeks": 40,
+   "lead_time_quote": "Lead time is 40 weeks from release for fabrication.",
+   "validity_days": 60,
+   "line_items": [
+    {
+     "description": "Switchgear lineup",
+     "amount": 352000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "480 V switchgear lineup, 3000 A bus, as specified: USD 352,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Metering",
+     "amount": 20000,
+     "scope_ids": [
+      "S6"
+     ],
+     "is_optional_adder": false,
+     "quote": "Revenue-grade power metering, class 0.2: USD 20,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory witness test",
+     "amount": 14500,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory witness test for up to two owner representatives: USD 14,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification",
+     "amount": 22000,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 22,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight",
+     "amount": 31000,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery FOB jobsite: USD 31,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Startup",
+     "amount": 18500,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Field startup and commissioning assistance, three days: USD 18,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Documentation",
+     "amount": 10500,
+     "scope_ids": [],
+     "is_optional_adder": false,
+     "quote": "Documentation, drawings and O&M manuals: USD 10,500",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "480 V switchgear lineup, 3000 A bus, as specified: USD 352,000"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory witness test for up to two owner representatives: USD 14,500"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 22,000"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Freight and delivery FOB jobsite: USD 31,000"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Field startup and commissioning assistance, three days: USD 18,500"
+    },
+    {
+     "scope_id": "S6",
+     "status": "included",
+     "quote": "Revenue-grade power metering, class 0.2: USD 20,000"
+    },
+    {
+     "scope_id": "S7",
+     "status": "included",
+     "quote": "Warranty: 24 months from energization."
+    }
+   ],
+   "exclusions": [],
+   "conditions": [
+    {
+     "text": "Copper surcharge adjusts at shipment",
+     "category": "commercial",
+     "impact": "medium",
+     "quote": "Copper content is priced at today's market and adjusts by surcharge at time of shipment.",
+     "locator": "p.2"
+    }
+   ]
+  },
+  "bid_C.pdf": {
+   "vendor_name": "Cobalt Electric Manufacturing",
+   "vendor_name_quote": "Cobalt Electric Manufacturing offers the following",
+   "total_price": 437800,
+   "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 437,800",
+   "lead_time_weeks": 28,
+   "lead_time_quote": "Lead time is 28 weeks from release.",
+   "validity_days": 14,
+   "line_items": [
+    {
+     "description": "Switchgear lineup (aluminum bus)",
+     "amount": 325000,
+     "scope_ids": [
+      "S1"
+     ],
+     "is_optional_adder": false,
+     "quote": "480 V switchgear lineup, 3000 A aluminum bus: USD 325,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Basic metering",
+     "amount": 11800,
+     "scope_ids": [
+      "S6"
+     ],
+     "is_optional_adder": false,
+     "quote": "Basic multifunction metering, accuracy class 0.5: USD 11,800",
+     "locator": "p.1"
+    },
+    {
+     "description": "Factory witness test",
+     "amount": 12000,
+     "scope_ids": [
+      "S2"
+     ],
+     "is_optional_adder": false,
+     "quote": "Factory witness test: USD 12,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Seismic certification",
+     "amount": 26500,
+     "scope_ids": [
+      "S3"
+     ],
+     "is_optional_adder": false,
+     "quote": "Seismic certification per IBC: USD 26,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Freight",
+     "amount": 28000,
+     "scope_ids": [
+      "S4"
+     ],
+     "is_optional_adder": false,
+     "quote": "Freight and delivery to site: USD 28,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Startup",
+     "amount": 16000,
+     "scope_ids": [
+      "S5"
+     ],
+     "is_optional_adder": false,
+     "quote": "Field startup and commissioning assistance: USD 16,000",
+     "locator": "p.1"
+    },
+    {
+     "description": "Documentation",
+     "amount": 18500,
+     "scope_ids": [],
+     "is_optional_adder": false,
+     "quote": "Documentation, drawings and O&M manuals: USD 18,500",
+     "locator": "p.1"
+    },
+    {
+     "description": "Extended 24-month warranty",
+     "amount": 9800,
+     "scope_ids": [
+      "S7"
+     ],
+     "is_optional_adder": true,
+     "quote": "Extended 24-month warranty from energization, add: USD 9,800",
+     "locator": "p.1"
+    }
+   ],
+   "coverage": [
+    {
+     "scope_id": "S1",
+     "status": "included",
+     "quote": "480 V switchgear lineup, 3000 A aluminum bus: USD 325,000"
+    },
+    {
+     "scope_id": "S2",
+     "status": "included",
+     "quote": "Factory witness test: USD 12,000"
+    },
+    {
+     "scope_id": "S3",
+     "status": "included",
+     "quote": "Seismic certification per IBC: USD 26,500"
+    },
+    {
+     "scope_id": "S4",
+     "status": "included",
+     "quote": "Freight and delivery to site: USD 28,000"
+    },
+    {
+     "scope_id": "S5",
+     "status": "included",
+     "quote": "Field startup and commissioning assistance: USD 16,000"
+    },
+    {
+     "scope_id": "S6",
+     "status": "partial",
+     "quote": "Revenue-grade metering is not included."
+    },
+    {
+     "scope_id": "S7",
+     "status": "partial",
+     "quote": "Standard warranty is 12 months from shipment."
+    }
+   ],
+   "exclusions": [
+    {
+     "text": "Revenue-grade metering",
+     "scope_ids": [
+      "S6"
+     ],
+     "quote": "Revenue-grade metering is not included.",
+     "locator": "p.2"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Aluminum bus offered in lieu of copper",
+     "category": "technical",
+     "impact": "high",
+     "quote": "Bus bars are aluminum, tin-plated, in lieu of copper.",
+     "locator": "p.2"
+    },
+    {
+     "text": "Quote valid only 14 days",
+     "category": "commercial",
+     "impact": "medium",
+     "quote": "This quotation is valid for 14 days.",
+     "locator": "p.2"
+    },
+    {
+     "text": "25% cancellation charge after release",
+     "category": "commercial",
+     "impact": "high",
+     "quote": "Cancellation after release incurs a charge of 25 percent of the order value.",
+     "locator": "p.2"
+    }
+   ]
+  }
+ },
+ "spec_requirements": [
+  {
+   "clause": "2.1.A",
+   "attribute": "rated_voltage",
+   "kind": "numeric",
+   "operator": "==",
+   "value": 480,
+   "value_text": null,
+   "unit": "V",
+   "mandatory": true,
+   "quote": "Switchgear shall be rated 480 V, 3-phase, 4-wire, 60 Hz.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.A",
+   "attribute": "frequency",
+   "kind": "numeric",
+   "operator": "==",
+   "value": 60,
+   "value_text": null,
+   "unit": "Hz",
+   "mandatory": true,
+   "quote": "Switchgear shall be rated 480 V, 3-phase, 4-wire, 60 Hz.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.B",
+   "attribute": "main_bus_rating",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 3000,
+   "value_text": null,
+   "unit": "A",
+   "mandatory": true,
+   "quote": "Main bus shall be rated not less than 3000 A.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.C",
+   "attribute": "bus_material",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "copper",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Bus bars shall be copper.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.D",
+   "attribute": "short_circuit_rating",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 65,
+   "value_text": null,
+   "unit": "kA",
+   "mandatory": true,
+   "quote": "Short-circuit current rating shall be not less than 65 kA at 480 V.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.E",
+   "attribute": "enclosure_type",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "NEMA 1",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Enclosures shall be NEMA 1.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.F",
+   "attribute": "ul_listing",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "UL 1558",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Switchgear shall be listed to UL 1558.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.G",
+   "attribute": "breaker_type",
+   "kind": "enum",
+   "operator": "==",
+   "value": null,
+   "value_text": "draw-out",
+   "unit": null,
+   "mandatory": true,
+   "quote": "Main and feeder breakers shall be draw-out type power circuit breakers.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.H",
+   "attribute": "arc_flash_maintenance_switch",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Switchgear shall include an arc-flash maintenance mode switch on each main breaker.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.1.I",
+   "attribute": "lineup_length",
+   "kind": "numeric",
+   "operator": "<=",
+   "value": 240,
+   "value_text": null,
+   "unit": "in",
+   "mandatory": true,
+   "quote": "Overall lineup length shall not exceed 240 in.",
+   "locator": "p.2"
+  },
+  {
+   "clause": "2.2.A",
+   "attribute": "metering_accuracy_class",
+   "kind": "numeric",
+   "operator": "<=",
+   "value": 0.2,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Metering shall be revenue-grade with accuracy class not worse than 0.2.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.1.A",
+   "attribute": "seismic_certification",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Manufacturer shall provide seismic certification per IBC for the installed location.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.1.B",
+   "attribute": "factory_witness_test",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Manufacturer shall perform factory witness testing with owner attendance.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.2.A",
+   "attribute": "warranty_period",
+   "kind": "numeric",
+   "operator": ">=",
+   "value": 24,
+   "value_text": null,
+   "unit": "months",
+   "mandatory": true,
+   "quote": "Warranty shall be not less than 24 months from energization.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.2.B",
+   "attribute": "om_manuals",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": true,
+   "quote": "Manufacturer shall submit O&M manuals prior to shipment.",
+   "locator": "p.3"
+  },
+  {
+   "clause": "3.2.C",
+   "attribute": "spare_parts_list",
+   "kind": "presence",
+   "operator": "present",
+   "value": null,
+   "value_text": null,
+   "unit": null,
+   "mandatory": false,
+   "quote": "Manufacturer should provide a recommended spare parts list.",
+   "locator": "p.3"
+  }
+ ],
+ "submittal_claims": {
+  "submittal_B.pdf": {
+   "vendor_marker": "Brightline Power Systems",
+   "claims": {
+    "rated_voltage": {
+     "found": true,
+     "quote": "Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz.",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "frequency": {
+     "found": true,
+     "quote": "Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz.",
+     "value": 60,
+     "value_text": null,
+     "unit": "Hz",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "main_bus_rating": {
+     "found": true,
+     "quote": "Main bus rating: 3200 A",
+     "value": 3200,
+     "value_text": null,
+     "unit": "A",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "bus_material": {
+     "found": true,
+     "quote": "Bus material: tin-plated copper",
+     "value": null,
+     "value_text": "tin-plated copper",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "short_circuit_rating": {
+     "found": true,
+     "quote": "Short-circuit current rating: 65 kA at 480 V",
+     "value": 65,
+     "value_text": null,
+     "unit": "kA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "enclosure_type": {
+     "found": true,
+     "quote": "Enclosure: NEMA 1",
+     "value": null,
+     "value_text": "NEMA 1",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "ul_listing": {
+     "found": true,
+     "quote": "Listed to UL 1558",
+     "value": null,
+     "value_text": "UL 1558",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "breaker_type": {
+     "found": true,
+     "quote": "Main and feeder breakers: draw-out power circuit breakers",
+     "value": null,
+     "value_text": "draw-out",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "arc_flash_maintenance_switch": {
+     "found": true,
+     "quote": "Arc-flash maintenance mode switch provided on all main breakers.",
+     "value": null,
+     "value_text": "provided",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "lineup_length": {
+     "found": true,
+     "quote": "Overall lineup length: 19.5 ft",
+     "value": 19.5,
+     "value_text": null,
+     "unit": "ft",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "metering_accuracy_class": {
+     "found": true,
+     "quote": "Metering: revenue-grade, accuracy class 0.2",
+     "value": 0.2,
+     "value_text": null,
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is attached as Appendix C.",
+     "value": null,
+     "value_text": "attached",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "factory_witness_test": {
+     "found": true,
+     "quote": "Factory witness testing with owner attendance is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 24 months from energization.",
+     "value": 24,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "om_manuals": {
+     "found": true,
+     "quote": "O&M manuals will be delivered prior to shipment.",
+     "value": null,
+     "value_text": "yes",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_parts_list": {
+     "found": false,
+     "quote": null,
+     "value": null,
+     "value_text": null,
+     "unit": null,
+     "locator": null,
+     "judgement": null
+    }
+   }
+  },
+  "submittal_C.pdf": {
+   "vendor_marker": "Cobalt Electric Manufacturing",
+   "claims": {
+    "rated_voltage": {
+     "found": true,
+     "quote": "Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz.",
+     "value": 480,
+     "value_text": null,
+     "unit": "V",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "frequency": {
+     "found": true,
+     "quote": "Rated voltage: 480 V, 3-phase, 4-wire, 60 Hz.",
+     "value": 60,
+     "value_text": null,
+     "unit": "Hz",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "main_bus_rating": {
+     "found": true,
+     "quote": "Main bus rating: 3000 A",
+     "value": 3000,
+     "value_text": null,
+     "unit": "A",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "bus_material": {
+     "found": true,
+     "quote": "Bus material: aluminum, tin-plated",
+     "value": null,
+     "value_text": "aluminum, tin-plated",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "short_circuit_rating": {
+     "found": true,
+     "quote": "Short-circuit current rating: 65 kA at 480 V",
+     "value": 65,
+     "value_text": null,
+     "unit": "kA",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "enclosure_type": {
+     "found": true,
+     "quote": "Enclosure: NEMA 1",
+     "value": null,
+     "value_text": "NEMA 1",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "ul_listing": {
+     "found": true,
+     "quote": "Listed to UL 1558",
+     "value": null,
+     "value_text": "UL 1558",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "breaker_type": {
+     "found": true,
+     "quote": "Breakers: fixed-mounted molded-case circuit breakers",
+     "value": null,
+     "value_text": "fixed-mounted molded-case",
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "arc_flash_maintenance_switch": {
+     "found": false,
+     "quote": null,
+     "value": null,
+     "value_text": null,
+     "unit": null,
+     "locator": null,
+     "judgement": null
+    },
+    "lineup_length": {
+     "found": true,
+     "quote": "Overall lineup length: 252 in.",
+     "value": 252,
+     "value_text": null,
+     "unit": "in",
+     "locator": "p.1",
+     "judgement": null
+    },
+    "metering_accuracy_class": {
+     "found": true,
+     "quote": "Metering: multifunction meter, accuracy class 0.5",
+     "value": 0.5,
+     "value_text": null,
+     "unit": null,
+     "locator": "p.1",
+     "judgement": null
+    },
+    "seismic_certification": {
+     "found": true,
+     "quote": "Seismic certification per IBC is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "factory_witness_test": {
+     "found": true,
+     "quote": "Factory witness test is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "warranty_period": {
+     "found": true,
+     "quote": "Warranty: 12 months from shipment.",
+     "value": 12,
+     "value_text": null,
+     "unit": "months",
+     "locator": "p.2",
+     "judgement": null
+    },
+    "om_manuals": {
+     "found": true,
+     "quote": "O&M manuals will be delivered with the equipment.",
+     "value": null,
+     "value_text": "yes",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    },
+    "spare_parts_list": {
+     "found": true,
+     "quote": "A recommended spare parts list is included.",
+     "value": null,
+     "value_text": "included",
+     "unit": null,
+     "locator": "p.2",
+     "judgement": null
+    }
+   }
+  }
+ },
+ "expected": {
+  "headline_rank": [
+   "bid_A.pdf",
+   "bid_C.pdf",
+   "bid_B.pdf"
+  ],
+  "leveled_mid": {
+   "bid_A.pdf": 496250,
+   "bid_B.pdf": 468500,
+   "bid_C.pdf": 456300
+  },
+  "leveled_rank": [
+   "bid_C.pdf",
+   "bid_B.pdf",
+   "bid_A.pdf"
+  ],
+  "submittal_C_statuses": {
+   "deviates": [
+    "bus_material",
+    "breaker_type",
+    "lineup_length",
+    "metering_accuracy_class",
+    "warranty_period"
+   ],
+   "missing": [
+    "arc_flash_maintenance_switch"
+   ]
+  },
+  "submittal_B_statuses": {
+   "missing": [
+    "spare_parts_list"
+   ]
+  }
+ }
+}

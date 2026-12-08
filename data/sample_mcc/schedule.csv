@@ -1,0 +1,6 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+MCC-100,MCC submittal review and approval,2027-03-15,2027-04-05,
+MCC-110,Procure and deliver motor control center,2027-04-05,2027-09-15,MCC-100
+MCC-120,Electrical room civil preparation,2027-06-01,2027-09-01,
+MCC-130,Install motor control center,2027-09-15,2027-10-01,"MCC-110,MCC-120"
+MCC-140,MCC startup and commissioning,2027-10-01,2027-10-15,MCC-130

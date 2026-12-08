@@ -1,0 +1,41 @@
+{
+  "project_id": "BETA",
+  "package_id": "BETA-26-12-19",
+  "package_name": "Pad-Mount Transformers (4 x 2500 kVA)",
+  "scope_items": [
+    {
+      "id": "S1",
+      "description": "Four 2500 kVA pad-mount transformers, 34.5 kV to 480Y/277 V, complete",
+      "required": true
+    },
+    {
+      "id": "S2",
+      "description": "Factory routine and impulse tests with certified test reports",
+      "required": true
+    },
+    {
+      "id": "S3",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    },
+    {
+      "id": "S4",
+      "description": "Offloading and setting on pads",
+      "required": true
+    },
+    {
+      "id": "S5",
+      "description": "Seismic certification per IBC",
+      "required": true
+    },
+    {
+      "id": "S6",
+      "description": "24-month warranty from energization",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-11-01",
+  "order_by_date": "2026-12-21",
+  "budget_usd": 560000,
+  "as_of": "2026-12-01"
+}

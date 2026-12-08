@@ -1,0 +1,41 @@
+{
+  "project_id": "SUNRISE-IND",
+  "package_id": "SUNRISE-IND-27-26-00",
+  "package_name": "Variable Frequency Drives (10 Units)",
+  "scope_items": [
+    {
+      "id": "V1",
+      "description": "10 variable frequency drives: 2 x 50 HP, 3 x 100 HP, 3 x 150 HP, 2 x 250 HP, 480 V, complete",
+      "required": true
+    },
+    {
+      "id": "V2",
+      "description": "Harmonic filters for all drives",
+      "required": true
+    },
+    {
+      "id": "V3",
+      "description": "Bypass switches for all 10 drives",
+      "required": true
+    },
+    {
+      "id": "V4",
+      "description": "Site startup and commissioning for all drives",
+      "required": true
+    },
+    {
+      "id": "V5",
+      "description": "24-month warranty from commissioning",
+      "required": true
+    },
+    {
+      "id": "V6",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "need_by_date": "2027-09-15",
+  "order_by_date": "2027-05-01",
+  "budget_usd": 450000,
+  "as_of": "2026-12-07"
+}

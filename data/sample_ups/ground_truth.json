@@ -1,0 +1,795 @@
+{
+  "scope": [
+    {
+      "id": "U1",
+      "description": "500 kVA online double-conversion UPS module, 480 V input, 480 V output",
+      "required": true
+    },
+    {
+      "id": "U2",
+      "description": "Battery cabinets for minimum 10-minute runtime at 400 kW load",
+      "required": true
+    },
+    {
+      "id": "U3",
+      "description": "Maintenance bypass switch, 500 kVA",
+      "required": true
+    },
+    {
+      "id": "U4",
+      "description": "Remote monitoring panel with SNMP interface",
+      "required": true
+    },
+    {
+      "id": "U5",
+      "description": "Factory acceptance test with certified test report",
+      "required": true
+    },
+    {
+      "id": "U6",
+      "description": "Site startup and commissioning",
+      "required": true
+    },
+    {
+      "id": "U7",
+      "description": "24-month warranty from commissioning",
+      "required": true
+    },
+    {
+      "id": "U8",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_falcon.txt": {
+      "vendor_name": "Falcon Power Systems",
+      "vendor_name_quote": "Falcon Power Systems is pleased to quote the following for the Omega Data Center UPS Package.",
+      "total_price": 250000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 250,000",
+      "lead_time_weeks": 22,
+      "lead_time_quote": "Lead time: 22 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "500 kVA online double-conversion UPS, 480V in/out",
+          "amount": 148000,
+          "scope_ids": [
+            "U1"
+          ],
+          "is_optional_adder": false,
+          "quote": "500 kVA online double-conversion UPS, 480V in/out: USD 148,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Battery cabinets, 10-min runtime at 400 kW load",
+          "amount": 62000,
+          "scope_ids": [
+            "U2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Battery cabinets, 10-min runtime at 400 kW load: USD 62,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Maintenance bypass switch, 500 kVA",
+          "amount": 14000,
+          "scope_ids": [
+            "U3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Maintenance bypass switch, 500 kVA: USD 14,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote monitoring panel, SNMP interface",
+          "amount": 8000,
+          "scope_ids": [
+            "U4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote monitoring panel, SNMP interface: USD 8,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified test report",
+          "amount": 5000,
+          "scope_ids": [
+            "U5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified test report: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning",
+          "amount": 4500,
+          "scope_ids": [
+            "U6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 2000,
+          "scope_ids": [
+            "U7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 6500,
+          "scope_ids": [
+            "U8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 6,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "U1",
+          "status": "included",
+          "quote": "500 kVA online double-conversion UPS, 480V in/out"
+        },
+        {
+          "scope_id": "U2",
+          "status": "included",
+          "quote": "Battery cabinets, 10-min runtime at 400 kW load"
+        },
+        {
+          "scope_id": "U3",
+          "status": "included",
+          "quote": "Maintenance bypass switch, 500 kVA"
+        },
+        {
+          "scope_id": "U4",
+          "status": "included",
+          "quote": "Remote monitoring panel, SNMP interface"
+        },
+        {
+          "scope_id": "U5",
+          "status": "included",
+          "quote": "Factory acceptance test with certified test report"
+        },
+        {
+          "scope_id": "U6",
+          "status": "included",
+          "quote": "Site startup and commissioning"
+        },
+        {
+          "scope_id": "U7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "U8",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_grove.txt": {
+      "vendor_name": "Grove Electrical",
+      "vendor_name_quote": "Grove Electrical submits this quotation for the Omega Data Center UPS System.",
+      "total_price": 234500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 234,500",
+      "lead_time_weeks": 20,
+      "lead_time_quote": "Lead time: 20 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "500 kVA double-conversion UPS module, 480V",
+          "amount": 143000,
+          "scope_ids": [
+            "U1"
+          ],
+          "is_optional_adder": false,
+          "quote": "500 kVA double-conversion UPS module, 480V: USD 143,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Battery cabinets, 10-min at 400 kW",
+          "amount": 60000,
+          "scope_ids": [
+            "U2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Battery cabinets, 10-min at 400 kW: USD 60,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Maintenance bypass switch",
+          "amount": 13000,
+          "scope_ids": [
+            "U3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Maintenance bypass switch: USD 13,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote monitoring, SNMP",
+          "amount": 7500,
+          "scope_ids": [
+            "U4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote monitoring, SNMP: USD 7,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 4500,
+          "scope_ids": [
+            "U5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning",
+          "amount": 4000,
+          "scope_ids": [
+            "U6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty 24 months",
+          "amount": 1500,
+          "scope_ids": [
+            "U7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty 24 months: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight FOB jobsite",
+          "amount": 6000,
+          "scope_ids": [
+            "U8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight FOB jobsite: USD 6,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "U1",
+          "status": "included",
+          "quote": "500 kVA double-conversion UPS module, 480V"
+        },
+        {
+          "scope_id": "U2",
+          "status": "included",
+          "quote": "Battery cabinets, 10-min at 400 kW"
+        },
+        {
+          "scope_id": "U3",
+          "status": "included",
+          "quote": "Maintenance bypass switch"
+        },
+        {
+          "scope_id": "U4",
+          "status": "included",
+          "quote": "Remote monitoring, SNMP"
+        },
+        {
+          "scope_id": "U5",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "U6",
+          "status": "included",
+          "quote": "Startup and commissioning"
+        },
+        {
+          "scope_id": "U7",
+          "status": "included",
+          "quote": "Warranty 24 months"
+        },
+        {
+          "scope_id": "U8",
+          "status": "included",
+          "quote": "Freight FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_highland.txt": {
+      "vendor_name": "Highland Systems",
+      "vendor_name_quote": "Highland Systems is pleased to propose the following for the Omega DC UPS System.",
+      "total_price": 230000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 230,000",
+      "lead_time_weeks": 18,
+      "lead_time_quote": "Lead time: 18 weeks from release for fabrication.",
+      "validity_days": 10,
+      "line_items": [
+        {
+          "description": "500 kVA online UPS, 480V",
+          "amount": 138000,
+          "scope_ids": [
+            "U1"
+          ],
+          "is_optional_adder": false,
+          "quote": "500 kVA online UPS, 480V: USD 138,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Battery cabinets, 10-min runtime at 400 kW",
+          "amount": 58000,
+          "scope_ids": [
+            "U2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Battery cabinets, 10-min runtime at 400 kW: USD 58,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Maintenance bypass switch, 500 kVA",
+          "amount": 12500,
+          "scope_ids": [
+            "U3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Maintenance bypass switch, 500 kVA: USD 12,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote monitoring panel, SNMP",
+          "amount": 7000,
+          "scope_ids": [
+            "U4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote monitoring panel, SNMP: USD 7,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 4000,
+          "scope_ids": [
+            "U5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning",
+          "amount": 3500,
+          "scope_ids": [
+            "U6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months",
+          "amount": 1500,
+          "scope_ids": [
+            "U7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight to site, FOB jobsite",
+          "amount": 5500,
+          "scope_ids": [
+            "U8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight to site, FOB jobsite: USD 5,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "U1",
+          "status": "included",
+          "quote": "500 kVA online UPS, 480V"
+        },
+        {
+          "scope_id": "U2",
+          "status": "included",
+          "quote": "Battery cabinets, 10-min runtime at 400 kW"
+        },
+        {
+          "scope_id": "U3",
+          "status": "included",
+          "quote": "Maintenance bypass switch, 500 kVA"
+        },
+        {
+          "scope_id": "U4",
+          "status": "included",
+          "quote": "Remote monitoring panel, SNMP"
+        },
+        {
+          "scope_id": "U5",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "U6",
+          "status": "included",
+          "quote": "Startup and commissioning"
+        },
+        {
+          "scope_id": "U7",
+          "status": "included",
+          "quote": "Warranty, 24 months"
+        },
+        {
+          "scope_id": "U8",
+          "status": "included",
+          "quote": "Freight to site, FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": [
+        {
+          "text": "Price valid 10 days only",
+          "category": "commercial",
+          "impact": "high",
+          "quote": "This quotation is valid for 10 days from date above.",
+          "locator": "p.1"
+        }
+      ]
+    },
+    "bid_ironvale.txt": {
+      "vendor_name": "Ironvale Electric",
+      "vendor_name_quote": "Ironvale Electric offers the following for the Omega Data Center UPS System.",
+      "total_price": 257000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 257,000",
+      "lead_time_weeks": 24,
+      "lead_time_quote": "Lead time: 24 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "500 kVA double-conversion UPS module, 480V in/out",
+          "amount": 151000,
+          "scope_ids": [
+            "U1"
+          ],
+          "is_optional_adder": false,
+          "quote": "500 kVA double-conversion UPS module, 480V in/out: USD 151,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Battery cabinets, 10-min runtime at 400 kW",
+          "amount": 64000,
+          "scope_ids": [
+            "U2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Battery cabinets, 10-min runtime at 400 kW: USD 64,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Maintenance bypass switch, 500 kVA",
+          "amount": 14500,
+          "scope_ids": [
+            "U3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Maintenance bypass switch, 500 kVA: USD 14,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote monitoring, SNMP",
+          "amount": 8500,
+          "scope_ids": [
+            "U4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote monitoring, SNMP: USD 8,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test",
+          "amount": 5500,
+          "scope_ids": [
+            "U5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test: USD 5,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, one day",
+          "amount": 4500,
+          "scope_ids": [
+            "U6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, one day: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 2000,
+          "scope_ids": [
+            "U7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 7000,
+          "scope_ids": [
+            "U8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 7,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "U1",
+          "status": "included",
+          "quote": "500 kVA double-conversion UPS module, 480V in/out"
+        },
+        {
+          "scope_id": "U2",
+          "status": "included",
+          "quote": "Battery cabinets, 10-min runtime at 400 kW"
+        },
+        {
+          "scope_id": "U3",
+          "status": "included",
+          "quote": "Maintenance bypass switch, 500 kVA"
+        },
+        {
+          "scope_id": "U4",
+          "status": "included",
+          "quote": "Remote monitoring, SNMP"
+        },
+        {
+          "scope_id": "U5",
+          "status": "included",
+          "quote": "Factory acceptance test"
+        },
+        {
+          "scope_id": "U6",
+          "status": "included",
+          "quote": "Startup and commissioning, one day"
+        },
+        {
+          "scope_id": "U7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "U8",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "ups_kva",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 500,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "quote": "UPS shall be rated not less than 500 kVA.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "ups_topology",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "online double-conversion",
+      "unit": null,
+      "mandatory": true,
+      "quote": "UPS shall be online double-conversion topology.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.C",
+      "attribute": "input_voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "Input voltage shall be 480 V, 3-phase.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "battery_runtime_kw",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 400,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "quote": "Battery system shall provide not less than 10 minutes runtime at 400 kW load.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.2.B",
+      "attribute": "battery_runtime_min",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 10,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "quote": "Battery system shall provide not less than 10 minutes runtime at 400 kW load.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.3.A",
+      "attribute": "bypass_switch",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "A maintenance bypass switch shall be provided.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.4.A",
+      "attribute": "monitoring_protocol",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "SNMP",
+      "unit": null,
+      "mandatory": true,
+      "quote": "Remote monitoring panel shall include SNMP interface.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from commissioning.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_falcon.txt": {
+      "vendor_marker": "Falcon Power Systems",
+      "claims": {
+        "ups_kva": {
+          "found": true,
+          "quote": "500 kVA online double-conversion UPS, 480V in/out",
+          "value": 500,
+          "value_text": null,
+          "unit": "kVA",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "ups_topology": {
+          "found": true,
+          "quote": "Topology: online double-conversion",
+          "value": null,
+          "value_text": "online double-conversion",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "input_voltage": {
+          "found": true,
+          "quote": "Input voltage: 480 V, 3-phase, 60 Hz",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "battery_runtime_kw": {
+          "found": true,
+          "quote": "Battery runtime: 10 minutes at 400 kW load",
+          "value": 400,
+          "value_text": null,
+          "unit": "kW",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "battery_runtime_min": {
+          "found": true,
+          "quote": "Battery runtime: 10 minutes at 400 kW load",
+          "value": 10,
+          "value_text": null,
+          "unit": "minutes",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "bypass_switch": {
+          "found": true,
+          "quote": "Maintenance bypass switch: 500 kVA, included",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "monitoring_protocol": {
+          "found": true,
+          "quote": "Remote monitoring: SNMP interface included",
+          "value": null,
+          "value_text": "SNMP",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Warranty: 24 months from commissioning date",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_highland.txt",
+      "bid_grove.txt",
+      "bid_falcon.txt",
+      "bid_ironvale.txt"
+    ],
+    "leveled_mid": {
+      "bid_falcon.txt": 250000,
+      "bid_grove.txt": 234500,
+      "bid_highland.txt": 230000,
+      "bid_ironvale.txt": 257000
+    },
+    "leveled_rank": [
+      "bid_highland.txt",
+      "bid_grove.txt",
+      "bid_falcon.txt",
+      "bid_ironvale.txt"
+    ],
+    "arithmetic_mismatch": [
+      "bid_grove.txt"
+    ],
+    "submittal_falcon_statuses": {}
+  }
+}

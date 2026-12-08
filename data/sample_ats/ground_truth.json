@@ -1,0 +1,612 @@
+{
+  "scope": [
+    {
+      "id": "A1",
+      "description": "4000 A automatic transfer switch (ATS), bypass isolation, 480 V, 3-phase, NEMA 3R",
+      "required": true
+    },
+    {
+      "id": "A2",
+      "description": "Remote annunciator panel with status indicators",
+      "required": true
+    },
+    {
+      "id": "A3",
+      "description": "Factory test with certified test report",
+      "required": true
+    },
+    {
+      "id": "A4",
+      "description": "Site startup and commissioning",
+      "required": true
+    },
+    {
+      "id": "A5",
+      "description": "24-month warranty from commissioning",
+      "required": true
+    },
+    {
+      "id": "A6",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_westgate.txt": {
+      "vendor_name": "Westgate Power",
+      "vendor_name_quote": "Westgate Power is pleased to quote the following for the Mesa Hospital Transfer Switch Package.",
+      "total_price": 92500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 92,500",
+      "lead_time_weeks": 18,
+      "lead_time_quote": "Lead time: 18 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "3000A ATS, bypass isolation, 480V, NEMA 3R",
+          "amount": 72000,
+          "scope_ids": [
+            "A1"
+          ],
+          "is_optional_adder": false,
+          "quote": "3000A ATS, bypass isolation, 480V, NEMA 3R: USD 72,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote annunciator panel",
+          "amount": 6000,
+          "scope_ids": [
+            "A2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote annunciator panel: USD 6,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified report",
+          "amount": 4000,
+          "scope_ids": [
+            "A3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified report: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning",
+          "amount": 3500,
+          "scope_ids": [
+            "A4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months",
+          "amount": 1500,
+          "scope_ids": [
+            "A5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 5500,
+          "scope_ids": [
+            "A6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 5,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "A1",
+          "status": "included",
+          "quote": "3000A ATS, bypass isolation, 480V, NEMA 3R"
+        },
+        {
+          "scope_id": "A2",
+          "status": "included",
+          "quote": "Remote annunciator panel"
+        },
+        {
+          "scope_id": "A3",
+          "status": "included",
+          "quote": "Factory test with certified report"
+        },
+        {
+          "scope_id": "A4",
+          "status": "included",
+          "quote": "Startup and commissioning"
+        },
+        {
+          "scope_id": "A5",
+          "status": "included",
+          "quote": "Warranty, 24 months"
+        },
+        {
+          "scope_id": "A6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_xerxes.txt": {
+      "vendor_name": "Xerxes Electric",
+      "vendor_name_quote": "Xerxes Electric submits this quotation for the Mesa Hospital Automatic Transfer Switch.",
+      "total_price": 96500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 96,500",
+      "lead_time_weeks": 16,
+      "lead_time_quote": "Lead time: 16 weeks from release for fabrication.",
+      "validity_days": 30,
+      "line_items": [
+        {
+          "description": "4000A ATS, bypass isolation, 480V, NEMA 1",
+          "amount": 76000,
+          "scope_ids": [
+            "A1"
+          ],
+          "is_optional_adder": false,
+          "quote": "4000A ATS, bypass isolation, 480V, NEMA 1: USD 76,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote annunciator panel, NEMA 1",
+          "amount": 6500,
+          "scope_ids": [
+            "A2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote annunciator panel, NEMA 1: USD 6,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified test report",
+          "amount": 4000,
+          "scope_ids": [
+            "A3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified test report: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning",
+          "amount": 3500,
+          "scope_ids": [
+            "A4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 1500,
+          "scope_ids": [
+            "A5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery to site",
+          "amount": 5000,
+          "scope_ids": [
+            "A6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery to site: USD 5,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "A1",
+          "status": "included",
+          "quote": "4000A ATS, bypass isolation, 480V, NEMA 1"
+        },
+        {
+          "scope_id": "A2",
+          "status": "included",
+          "quote": "Remote annunciator panel, NEMA 1"
+        },
+        {
+          "scope_id": "A3",
+          "status": "included",
+          "quote": "Factory test with certified test report"
+        },
+        {
+          "scope_id": "A4",
+          "status": "included",
+          "quote": "Site startup and commissioning"
+        },
+        {
+          "scope_id": "A5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "A6",
+          "status": "included",
+          "quote": "Freight and delivery to site"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_yellowstone.txt": {
+      "vendor_name": "Yellowstone Transfer Systems",
+      "vendor_name_quote": "Yellowstone Transfer Systems is pleased to propose the following for the Mesa Hospital ATS Package.",
+      "total_price": 112000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 112,000",
+      "lead_time_weeks": 22,
+      "lead_time_quote": "Lead time: 22 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "4000A automatic transfer switch, bypass isolation, 480V, 3-phase, NEMA 3R",
+          "amount": 88000,
+          "scope_ids": [
+            "A1"
+          ],
+          "is_optional_adder": false,
+          "quote": "4000A automatic transfer switch, bypass isolation, 480V, 3-phase, NEMA 3R: USD 88,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote annunciator panel with status indicators",
+          "amount": 7500,
+          "scope_ids": [
+            "A2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote annunciator panel with status indicators: USD 7,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test with certified test report",
+          "amount": 4500,
+          "scope_ids": [
+            "A3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test with certified test report: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning",
+          "amount": 4000,
+          "scope_ids": [
+            "A4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 2000,
+          "scope_ids": [
+            "A5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 2,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 6000,
+          "scope_ids": [
+            "A6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 6,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "A1",
+          "status": "included",
+          "quote": "4000A automatic transfer switch, bypass isolation, 480V, 3-phase, NEMA 3R"
+        },
+        {
+          "scope_id": "A2",
+          "status": "included",
+          "quote": "Remote annunciator panel with status indicators"
+        },
+        {
+          "scope_id": "A3",
+          "status": "included",
+          "quote": "Factory test with certified test report"
+        },
+        {
+          "scope_id": "A4",
+          "status": "included",
+          "quote": "Site startup and commissioning"
+        },
+        {
+          "scope_id": "A5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "A6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_zenith.txt": {
+      "vendor_name": "Zenith Controls",
+      "vendor_name_quote": "Zenith Controls offers the following for the Mesa Hospital Automatic Transfer Switch.",
+      "total_price": 114500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 114,500",
+      "lead_time_weeks": 24,
+      "lead_time_quote": "Lead time: 24 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "4000A ATS, bypass isolation type, 480V, NEMA 3R outdoor",
+          "amount": 91000,
+          "scope_ids": [
+            "A1"
+          ],
+          "is_optional_adder": false,
+          "quote": "4000A ATS, bypass isolation type, 480V, NEMA 3R outdoor: USD 91,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Remote annunciator panel",
+          "amount": 7000,
+          "scope_ids": [
+            "A2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Remote annunciator panel: USD 7,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory test, certified test report",
+          "amount": 4500,
+          "scope_ids": [
+            "A3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory test, certified test report: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, one day",
+          "amount": 4000,
+          "scope_ids": [
+            "A4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, one day: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning date",
+          "amount": 1500,
+          "scope_ids": [
+            "A5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning date: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 6500,
+          "scope_ids": [
+            "A6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 6,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "A1",
+          "status": "included",
+          "quote": "4000A ATS, bypass isolation type, 480V, NEMA 3R outdoor"
+        },
+        {
+          "scope_id": "A2",
+          "status": "included",
+          "quote": "Remote annunciator panel"
+        },
+        {
+          "scope_id": "A3",
+          "status": "included",
+          "quote": "Factory test, certified test report"
+        },
+        {
+          "scope_id": "A4",
+          "status": "included",
+          "quote": "Startup and commissioning, one day"
+        },
+        {
+          "scope_id": "A5",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning date"
+        },
+        {
+          "scope_id": "A6",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "ats_amp_rating",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 4000,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "quote": "ATS shall be rated not less than 4000 amperes.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "ats_voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "ATS shall be rated 480 V, 3-phase.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.C",
+      "attribute": "ats_type",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "bypass isolation",
+      "unit": null,
+      "mandatory": true,
+      "quote": "ATS shall be bypass isolation type.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.D",
+      "attribute": "enclosure_rating",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "quote": "Enclosure shall be rated NEMA 3R for outdoor installation.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "remote_annunciator",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "A remote annunciator panel with status indicators shall be provided.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from date of commissioning.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_yellowstone.txt": {
+      "vendor_marker": "Yellowstone Transfer Systems",
+      "claims": {
+        "ats_amp_rating": {
+          "found": true,
+          "quote": "4000A automatic transfer switch, bypass isolation, 480V, 3-phase, NEMA 3R",
+          "value": 4000,
+          "value_text": null,
+          "unit": "A",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "ats_voltage": {
+          "found": true,
+          "quote": "Voltage: 480 V, 3-phase",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "ats_type": {
+          "found": true,
+          "quote": "Type: bypass isolation",
+          "value": null,
+          "value_text": "bypass isolation",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "enclosure_rating": {
+          "found": true,
+          "quote": "Enclosure: NEMA 3R outdoor rated",
+          "value": null,
+          "value_text": "NEMA 3R",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "remote_annunciator": {
+          "found": true,
+          "quote": "Remote annunciator panel with status indicators: included",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Warranty: 24 months from commissioning",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_westgate.txt",
+      "bid_xerxes.txt",
+      "bid_yellowstone.txt",
+      "bid_zenith.txt"
+    ],
+    "leveled_mid": {
+      "bid_westgate.txt": 92500,
+      "bid_xerxes.txt": 96500,
+      "bid_yellowstone.txt": 112000,
+      "bid_zenith.txt": 114500
+    },
+    "leveled_rank": [
+      "bid_westgate.txt",
+      "bid_xerxes.txt",
+      "bid_yellowstone.txt",
+      "bid_zenith.txt"
+    ],
+    "submittal_yellowstone_statuses": {}
+  }
+}

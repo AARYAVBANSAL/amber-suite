@@ -1,0 +1,999 @@
+{
+  "scope": [
+    {
+      "id": "G1",
+      "description": "2000 kW standby diesel generator set, 480 V, 3-phase, 4-wire, 60 Hz, complete with engine, alternator and control panel",
+      "required": true
+    },
+    {
+      "id": "G2",
+      "description": "Automatic transfer switch (ATS), 4000 A, bypass isolation type",
+      "required": true
+    },
+    {
+      "id": "G3",
+      "description": "Sub-base fuel tank, minimum 500 gallons, integral with generator skid",
+      "required": true
+    },
+    {
+      "id": "G4",
+      "description": "Outdoor weather-protective, sound-attenuated enclosure, NEMA 3R",
+      "required": true
+    },
+    {
+      "id": "G5",
+      "description": "Factory acceptance test with certified test report",
+      "required": true
+    },
+    {
+      "id": "G6",
+      "description": "Site startup and commissioning, one day",
+      "required": true
+    },
+    {
+      "id": "G7",
+      "description": "24-month warranty from commissioning date",
+      "required": true
+    },
+    {
+      "id": "G8",
+      "description": "Freight and delivery to site (FOB jobsite)",
+      "required": true
+    }
+  ],
+  "bids": {
+    "bid_alpine.txt": {
+      "vendor_name": "Alpine Power Solutions",
+      "vendor_name_quote": "Alpine Power Solutions is pleased to quote the following for the Data Center Alpha Emergency Generator Package.",
+      "total_price": 420000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 420,000",
+      "lead_time_weeks": 22,
+      "lead_time_quote": "Lead time: 22 weeks from release for fabrication.",
+      "validity_days": 60,
+      "line_items": [
+        {
+          "description": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete",
+          "amount": 345000,
+          "scope_ids": [
+            "G1"
+          ],
+          "is_optional_adder": false,
+          "quote": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete: USD 345,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Automatic transfer switch (ATS), 4000 A bypass isolation type",
+          "amount": 29000,
+          "scope_ids": [
+            "G2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Automatic transfer switch (ATS), 4000 A bypass isolation type: USD 29,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Sub-base fuel tank, 500 gallons",
+          "amount": 12000,
+          "scope_ids": [
+            "G3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Sub-base fuel tank, 500 gallons: USD 12,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "NEMA 3R outdoor sound-attenuated enclosure",
+          "amount": 16000,
+          "scope_ids": [
+            "G4"
+          ],
+          "is_optional_adder": false,
+          "quote": "NEMA 3R outdoor sound-attenuated enclosure: USD 16,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified test report",
+          "amount": 5000,
+          "scope_ids": [
+            "G5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified test report: USD 5,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning, one day",
+          "amount": 3500,
+          "scope_ids": [
+            "G6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning, one day: USD 3,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 1500,
+          "scope_ids": [
+            "G7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 8000,
+          "scope_ids": [
+            "G8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 8,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "G1",
+          "status": "included",
+          "quote": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete"
+        },
+        {
+          "scope_id": "G2",
+          "status": "included",
+          "quote": "Automatic transfer switch (ATS), 4000 A bypass isolation type"
+        },
+        {
+          "scope_id": "G3",
+          "status": "included",
+          "quote": "Sub-base fuel tank, 500 gallons"
+        },
+        {
+          "scope_id": "G4",
+          "status": "included",
+          "quote": "NEMA 3R outdoor sound-attenuated enclosure"
+        },
+        {
+          "scope_id": "G5",
+          "status": "included",
+          "quote": "Factory acceptance test with certified test report"
+        },
+        {
+          "scope_id": "G6",
+          "status": "included",
+          "quote": "Site startup and commissioning, one day"
+        },
+        {
+          "scope_id": "G7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "G8",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_beacon.txt": {
+      "vendor_name": "Beacon Generator Systems",
+      "vendor_name_quote": "Beacon Generator Systems submits this quotation for the Data Center Alpha Emergency Generator Package.",
+      "total_price": 350000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 350,000",
+      "lead_time_weeks": 20,
+      "lead_time_quote": "Lead time: 20 weeks from release for fabrication.",
+      "validity_days": 45,
+      "line_items": [
+        {
+          "description": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete",
+          "amount": 322000,
+          "scope_ids": [
+            "G1"
+          ],
+          "is_optional_adder": false,
+          "quote": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete: USD 322,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Sub-base fuel tank, 500 gallons, integral with generator",
+          "amount": 12000,
+          "scope_ids": [
+            "G3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Sub-base fuel tank, 500 gallons, integral with generator: USD 12,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified test report",
+          "amount": 4500,
+          "scope_ids": [
+            "G5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified test report: USD 4,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning, one day",
+          "amount": 3000,
+          "scope_ids": [
+            "G6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning, one day: USD 3,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning date",
+          "amount": 1500,
+          "scope_ids": [
+            "G7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning date: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery FOB jobsite",
+          "amount": 7000,
+          "scope_ids": [
+            "G8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery FOB jobsite: USD 7,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Automatic transfer switch (ATS), 4000 A bypass isolation, add: USD 24,000.",
+          "amount": 24000,
+          "scope_ids": [
+            "G2"
+          ],
+          "is_optional_adder": true,
+          "quote": "Automatic transfer switch (ATS), 4000 A bypass isolation, add: USD 24,000.",
+          "locator": "p.1"
+        },
+        {
+          "description": "NEMA 3R outdoor sound-attenuated enclosure, add: USD 19,000.",
+          "amount": 19000,
+          "scope_ids": [
+            "G4"
+          ],
+          "is_optional_adder": true,
+          "quote": "NEMA 3R outdoor sound-attenuated enclosure, add: USD 19,000.",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "G1",
+          "status": "included",
+          "quote": "Generator set, 2000 kW standby, 480 V / 3-phase / 60 Hz, complete"
+        },
+        {
+          "scope_id": "G2",
+          "status": "excluded",
+          "quote": "Automatic transfer switch (ATS), 4000 A bypass isolation, add: USD 24,000."
+        },
+        {
+          "scope_id": "G3",
+          "status": "included",
+          "quote": "Sub-base fuel tank, 500 gallons, integral with generator"
+        },
+        {
+          "scope_id": "G4",
+          "status": "excluded",
+          "quote": "NEMA 3R outdoor sound-attenuated enclosure, add: USD 19,000."
+        },
+        {
+          "scope_id": "G5",
+          "status": "included",
+          "quote": "Factory acceptance test with certified test report"
+        },
+        {
+          "scope_id": "G6",
+          "status": "included",
+          "quote": "Site startup and commissioning, one day"
+        },
+        {
+          "scope_id": "G7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning date"
+        },
+        {
+          "scope_id": "G8",
+          "status": "included",
+          "quote": "Freight and delivery FOB jobsite"
+        }
+      ],
+      "exclusions": [
+        {
+          "text": "Automatic transfer switch (ATS), 4000 A, bypass isolation type",
+          "scope_ids": [
+            "G2"
+          ],
+          "quote": "Automatic transfer switch (ATS), 4000 A bypass isolation, add: USD 24,000.",
+          "locator": "p.1"
+        },
+        {
+          "text": "Outdoor weather-protective, sound-attenuated enclosure, NEMA 3R",
+          "scope_ids": [
+            "G4"
+          ],
+          "quote": "NEMA 3R outdoor sound-attenuated enclosure, add: USD 19,000.",
+          "locator": "p.1"
+        }
+      ],
+      "conditions": []
+    },
+    "bid_cascade.txt": {
+      "vendor_name": "Cascade Industrial Power",
+      "vendor_name_quote": "Cascade Industrial Power offers the following quotation for the Data Center Alpha Emergency Generator Package.",
+      "total_price": 398500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 398,500",
+      "lead_time_weeks": 24,
+      "lead_time_quote": "Lead time: 24 weeks from release for fabrication.",
+      "validity_days": 30,
+      "line_items": [
+        {
+          "description": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete",
+          "amount": 338000,
+          "scope_ids": [
+            "G1"
+          ],
+          "is_optional_adder": false,
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete: USD 338,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Automatic transfer switch, 4000 A bypass isolation",
+          "amount": 26000,
+          "scope_ids": [
+            "G2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Automatic transfer switch, 4000 A bypass isolation: USD 26,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Sub-base fuel tank, 500 gallons",
+          "amount": 11500,
+          "scope_ids": [
+            "G3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Sub-base fuel tank, 500 gallons: USD 11,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Outdoor NEMA 3R enclosure, sound-attenuated",
+          "amount": 14500,
+          "scope_ids": [
+            "G4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Outdoor NEMA 3R enclosure, sound-attenuated: USD 14,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified report",
+          "amount": 4000,
+          "scope_ids": [
+            "G5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified report: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Startup and commissioning, one day",
+          "amount": 2500,
+          "scope_ids": [
+            "G6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Startup and commissioning, one day: USD 2,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 1500,
+          "scope_ids": [
+            "G7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 1,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight and delivery to site",
+          "amount": 7000,
+          "scope_ids": [
+            "G8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight and delivery to site: USD 7,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "G1",
+          "status": "included",
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete"
+        },
+        {
+          "scope_id": "G2",
+          "status": "included",
+          "quote": "Automatic transfer switch, 4000 A bypass isolation"
+        },
+        {
+          "scope_id": "G3",
+          "status": "included",
+          "quote": "Sub-base fuel tank, 500 gallons"
+        },
+        {
+          "scope_id": "G4",
+          "status": "included",
+          "quote": "Outdoor NEMA 3R enclosure, sound-attenuated"
+        },
+        {
+          "scope_id": "G5",
+          "status": "included",
+          "quote": "Factory acceptance test with certified report"
+        },
+        {
+          "scope_id": "G6",
+          "status": "included",
+          "quote": "Startup and commissioning, one day"
+        },
+        {
+          "scope_id": "G7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "G8",
+          "status": "included",
+          "quote": "Freight and delivery to site"
+        }
+      ],
+      "exclusions": [],
+      "conditions": []
+    },
+    "bid_delta.txt": {
+      "vendor_name": "Delta PowerTech",
+      "vendor_name_quote": "Delta PowerTech is pleased to quote the following for the Data Center Alpha Emergency Generator System.",
+      "total_price": 388500,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 388,500",
+      "lead_time_weeks": 18,
+      "lead_time_quote": "Lead time: 18 weeks from release for fabrication.",
+      "validity_days": 10,
+      "line_items": [
+        {
+          "description": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz",
+          "amount": 325000,
+          "scope_ids": [
+            "G1"
+          ],
+          "is_optional_adder": false,
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz: USD 325,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Transfer switch, 4000 A bypass isolation type",
+          "amount": 25000,
+          "scope_ids": [
+            "G2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Transfer switch, 4000 A bypass isolation type: USD 25,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Fuel tank, 500 gallons, sub-base",
+          "amount": 11000,
+          "scope_ids": [
+            "G3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Fuel tank, 500 gallons, sub-base: USD 11,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Enclosure, NEMA 3R, sound-attenuated, outdoor",
+          "amount": 13500,
+          "scope_ids": [
+            "G4"
+          ],
+          "is_optional_adder": false,
+          "quote": "Enclosure, NEMA 3R, sound-attenuated, outdoor: USD 13,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test, certified report",
+          "amount": 4000,
+          "scope_ids": [
+            "G5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test, certified report: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning",
+          "amount": 2500,
+          "scope_ids": [
+            "G6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning: USD 2,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months",
+          "amount": 1000,
+          "scope_ids": [
+            "G7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months: USD 1,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Freight to jobsite",
+          "amount": 6500,
+          "scope_ids": [
+            "G8"
+          ],
+          "is_optional_adder": false,
+          "quote": "Freight to jobsite: USD 6,500",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "G1",
+          "status": "included",
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz"
+        },
+        {
+          "scope_id": "G2",
+          "status": "included",
+          "quote": "Transfer switch, 4000 A bypass isolation type"
+        },
+        {
+          "scope_id": "G3",
+          "status": "included",
+          "quote": "Fuel tank, 500 gallons, sub-base"
+        },
+        {
+          "scope_id": "G4",
+          "status": "included",
+          "quote": "Enclosure, NEMA 3R, sound-attenuated, outdoor"
+        },
+        {
+          "scope_id": "G5",
+          "status": "included",
+          "quote": "Factory acceptance test, certified report"
+        },
+        {
+          "scope_id": "G6",
+          "status": "included",
+          "quote": "Site startup and commissioning"
+        },
+        {
+          "scope_id": "G7",
+          "status": "included",
+          "quote": "Warranty, 24 months"
+        },
+        {
+          "scope_id": "G8",
+          "status": "included",
+          "quote": "Freight to jobsite"
+        }
+      ],
+      "exclusions": [],
+      "conditions": [
+        {
+          "text": "Price valid 10 days only",
+          "category": "commercial",
+          "impact": "high",
+          "quote": "This quotation is valid for 10 days from the date above.",
+          "locator": "p.1"
+        }
+      ]
+    },
+    "bid_echo.txt": {
+      "vendor_name": "Echo Electric Group",
+      "vendor_name_quote": "Echo Electric Group submits the following quotation for the Data Center Alpha Emergency Generator System.",
+      "total_price": 384000,
+      "total_quote": "TOTAL LUMP SUM PRICE (base scope): USD 384,000",
+      "lead_time_weeks": 19,
+      "lead_time_quote": "Lead time: 19 weeks from release for fabrication.",
+      "validity_days": 30,
+      "line_items": [
+        {
+          "description": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete",
+          "amount": 326000,
+          "scope_ids": [
+            "G1"
+          ],
+          "is_optional_adder": false,
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete: USD 326,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Automatic transfer switch, 4000 A bypass isolation",
+          "amount": 25500,
+          "scope_ids": [
+            "G2"
+          ],
+          "is_optional_adder": false,
+          "quote": "Automatic transfer switch, 4000 A bypass isolation: USD 25,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Sub-base fuel tank, 500 gallons",
+          "amount": 11000,
+          "scope_ids": [
+            "G3"
+          ],
+          "is_optional_adder": false,
+          "quote": "Sub-base fuel tank, 500 gallons: USD 11,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "NEMA 3R outdoor enclosure, sound-attenuated",
+          "amount": 14000,
+          "scope_ids": [
+            "G4"
+          ],
+          "is_optional_adder": false,
+          "quote": "NEMA 3R outdoor enclosure, sound-attenuated: USD 14,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Factory acceptance test with certified test report",
+          "amount": 4000,
+          "scope_ids": [
+            "G5"
+          ],
+          "is_optional_adder": false,
+          "quote": "Factory acceptance test with certified test report: USD 4,000",
+          "locator": "p.1"
+        },
+        {
+          "description": "Site startup and commissioning, one day",
+          "amount": 2500,
+          "scope_ids": [
+            "G6"
+          ],
+          "is_optional_adder": false,
+          "quote": "Site startup and commissioning, one day: USD 2,500",
+          "locator": "p.1"
+        },
+        {
+          "description": "Warranty, 24 months from commissioning",
+          "amount": 1000,
+          "scope_ids": [
+            "G7"
+          ],
+          "is_optional_adder": false,
+          "quote": "Warranty, 24 months from commissioning: USD 1,000",
+          "locator": "p.1"
+        }
+      ],
+      "coverage": [
+        {
+          "scope_id": "G1",
+          "status": "included",
+          "quote": "Generator set, 2000 kW standby, 480 V, 3-phase, 60 Hz, complete"
+        },
+        {
+          "scope_id": "G2",
+          "status": "included",
+          "quote": "Automatic transfer switch, 4000 A bypass isolation"
+        },
+        {
+          "scope_id": "G3",
+          "status": "included",
+          "quote": "Sub-base fuel tank, 500 gallons"
+        },
+        {
+          "scope_id": "G4",
+          "status": "included",
+          "quote": "NEMA 3R outdoor enclosure, sound-attenuated"
+        },
+        {
+          "scope_id": "G5",
+          "status": "included",
+          "quote": "Factory acceptance test with certified test report"
+        },
+        {
+          "scope_id": "G6",
+          "status": "included",
+          "quote": "Site startup and commissioning, one day"
+        },
+        {
+          "scope_id": "G7",
+          "status": "included",
+          "quote": "Warranty, 24 months from commissioning"
+        },
+        {
+          "scope_id": "G8",
+          "status": "excluded",
+          "quote": "G8 excluded from this proposal."
+        }
+      ],
+      "exclusions": [
+        {
+          "text": "Freight and delivery to site (FOB jobsite)",
+          "scope_ids": [
+            "G8"
+          ],
+          "quote": "Pricing is FOB factory. Freight and delivery to site is by the buyer.",
+          "locator": "p.1"
+        }
+      ],
+      "conditions": [
+        {
+          "text": "FOB factory \u2014 freight by buyer",
+          "category": "commercial",
+          "impact": "medium",
+          "quote": "Pricing is FOB factory. Freight and delivery to site is by the buyer.",
+          "locator": "p.1"
+        }
+      ]
+    }
+  },
+  "spec_requirements": [
+    {
+      "clause": "2.1.A",
+      "attribute": "rated_standby_kw",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 2000,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "quote": "Generator set shall be rated not less than 2000 kW at standby power, 0.8 power factor.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "rated_voltage",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 480,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "quote": "Generator shall be rated 480 volts, 3-phase, 4-wire, 60 Hz.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.B",
+      "attribute": "frequency",
+      "kind": "numeric",
+      "operator": "==",
+      "value": 60,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "quote": "Generator shall be rated 480 volts, 3-phase, 4-wire, 60 Hz.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.1.C",
+      "attribute": "fuel_type",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "quote": "Engine shall be diesel-fueled, four-cycle.",
+      "locator": "p.1"
+    },
+    {
+      "clause": "2.2.A",
+      "attribute": "ats_amp_rating",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 4000,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "quote": "Automatic transfer switch shall be rated not less than 4000 amperes.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.2.B",
+      "attribute": "ats_type",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "bypass isolation",
+      "unit": null,
+      "mandatory": true,
+      "quote": "Transfer switch shall be bypass isolation type.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.3.A",
+      "attribute": "fuel_tank_gallons",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 500,
+      "value_text": null,
+      "unit": "gallons",
+      "mandatory": true,
+      "quote": "Sub-base fuel tank shall have a minimum capacity of 500 gallons.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "2.4.A",
+      "attribute": "enclosure_rating",
+      "kind": "enum",
+      "operator": "==",
+      "value": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "quote": "Enclosure shall be rated NEMA 3R for outdoor installation.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.1.A",
+      "attribute": "warranty_months",
+      "kind": "numeric",
+      "operator": ">=",
+      "value": 24,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "quote": "Warranty shall be not less than 24 months from date of commissioning.",
+      "locator": "p.2"
+    },
+    {
+      "clause": "3.2.A",
+      "attribute": "factory_test",
+      "kind": "presence",
+      "operator": "present",
+      "value": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "quote": "Factory acceptance test shall be performed with certified test report.",
+      "locator": "p.2"
+    }
+  ],
+  "submittal_claims": {
+    "submittal_echo.txt": {
+      "vendor_marker": "Echo Electric Group",
+      "claims": {
+        "rated_standby_kw": {
+          "found": true,
+          "quote": "Rated standby power: 2000 kW at 0.8 power factor, 480 V, 3-phase, 4-wire, 60 Hz",
+          "value": 2000,
+          "value_text": null,
+          "unit": "kW",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "rated_voltage": {
+          "found": true,
+          "quote": "Rated standby power: 2000 kW at 0.8 power factor, 480 V, 3-phase, 4-wire, 60 Hz",
+          "value": 480,
+          "value_text": null,
+          "unit": "V",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "frequency": {
+          "found": true,
+          "quote": "Rated standby power: 2000 kW at 0.8 power factor, 480 V, 3-phase, 4-wire, 60 Hz",
+          "value": 60,
+          "value_text": null,
+          "unit": "Hz",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "fuel_type": {
+          "found": true,
+          "quote": "Engine: diesel-fueled, four-cycle, turbocharged",
+          "value": null,
+          "value_text": "diesel",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "ats_amp_rating": {
+          "found": true,
+          "quote": "Rated current: 4000 A continuous",
+          "value": 4000,
+          "value_text": null,
+          "unit": "A",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "ats_type": {
+          "found": true,
+          "quote": "Type: bypass isolation",
+          "value": null,
+          "value_text": "bypass isolation",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "fuel_tank_gallons": {
+          "found": true,
+          "quote": "Capacity: 500 gallons",
+          "value": 500,
+          "value_text": null,
+          "unit": "gallons",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "enclosure_rating": {
+          "found": true,
+          "quote": "Rating: NEMA 3R",
+          "value": null,
+          "value_text": "NEMA 3R",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        },
+        "warranty_months": {
+          "found": true,
+          "quote": "Duration: 24 months from date of commissioning",
+          "value": 24,
+          "value_text": null,
+          "unit": "months",
+          "locator": "p.1",
+          "judgement": null
+        },
+        "factory_test": {
+          "found": true,
+          "quote": "Factory acceptance test: included with certified test report",
+          "value": null,
+          "value_text": "included",
+          "unit": null,
+          "locator": "p.1",
+          "judgement": null
+        }
+      }
+    }
+  },
+  "expected": {
+    "headline_rank": [
+      "bid_delta.txt",
+      "bid_echo.txt",
+      "bid_beacon.txt",
+      "bid_cascade.txt",
+      "bid_alpine.txt"
+    ],
+    "leveled_mid": {
+      "bid_alpine.txt": 420000,
+      "bid_beacon.txt": 393000,
+      "bid_cascade.txt": 398500,
+      "bid_delta.txt": 388500,
+      "bid_echo.txt": 391000
+    },
+    "leveled_rank": [
+      "bid_delta.txt",
+      "bid_echo.txt",
+      "bid_beacon.txt",
+      "bid_cascade.txt",
+      "bid_alpine.txt"
+    ],
+    "arithmetic_mismatch": [
+      "bid_cascade.txt"
+    ],
+    "submittal_echo_statuses": {}
+  }
+}

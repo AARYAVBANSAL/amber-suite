@@ -1,0 +1,5 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+BW-100,Bus duct submittal and approval,2027-04-01,2027-04-22,
+BW-110,Procure and deliver bus duct system,2027-04-22,2027-09-15,BW-100
+BW-120,Structural supports and cable trays,2027-06-01,2027-08-15,
+BW-130,Install bus duct and plug-in units,2027-09-15,2027-09-30,"BW-110,BW-120"

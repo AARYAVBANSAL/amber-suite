@@ -1,0 +1,25 @@
+Grove Electrical — Quotation GE-5501
+
+Grove Electrical submits this quotation for the Omega Data Center UPS System.
+
+PROPOSAL SUMMARY
+
+  500 kVA double-conversion UPS module, 480V: USD 143,000
+  Battery cabinets, 10-min at 400 kW: USD 60,000
+  Maintenance bypass switch: USD 13,000
+  Remote monitoring, SNMP: USD 7,500
+  Factory acceptance test: USD 4,500
+  Startup and commissioning: USD 4,000
+  Warranty 24 months: USD 1,500
+  Freight FOB jobsite: USD 6,000
+
+TOTAL LUMP SUM PRICE (base scope): USD 234,500
+
+Lead time: 20 weeks from release for fabrication.
+
+
+
+TERMS AND CONDITIONS
+Prices valid 45 days.
+Payment: net 30 after delivery.
+SYNTHETIC SAMPLE DOCUMENT - fictional company and data, created for the Kaya AI Grand Challenge.

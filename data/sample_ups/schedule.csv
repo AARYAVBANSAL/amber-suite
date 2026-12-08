@@ -1,0 +1,6 @@
+Activity ID,Activity Name,Start,Finish,Predecessors
+UPS-100,UPS submittal review and approval,2027-03-01,2027-03-22,
+UPS-110,Procure and deliver UPS system,2027-03-22,2027-08-01,UPS-100
+UPS-120,UPS room civil and electrical rough-in,2027-05-01,2027-07-30,
+UPS-130,Install UPS system,2027-08-01,2027-08-20,"UPS-110,UPS-120"
+UPS-140,UPS startup and commissioning,2027-08-20,2027-09-01,UPS-130
